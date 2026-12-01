@@ -41,7 +41,7 @@ export function WordOfTheDay() {
 
       const requestId = ++requestCounter;
       try {
-        const response = await fetch(`/api/palavra-do-dia?dia=${today}`, {
+        const response = await fetch(`/api/palavra-do-dia?dia=${today}&at=${Date.now()}`, {
           cache: "no-store",
           headers: { "Cache-Control": "no-cache" },
         });
@@ -60,10 +60,14 @@ export function WordOfTheDay() {
     const id = window.setInterval(() => void refresh(), 60_000);
     const onVisible = () => { if (document.visibilityState === "visible") void refresh(); };
     document.addEventListener("visibilitychange", onVisible);
+    window.addEventListener("focus", onVisible);
+    window.addEventListener("pageshow", onVisible);
     return () => {
       active = false;
       window.clearInterval(id);
       document.removeEventListener("visibilitychange", onVisible);
+      window.removeEventListener("focus", onVisible);
+      window.removeEventListener("pageshow", onVisible);
     };
   }, []);
 
@@ -78,7 +82,7 @@ export function WordOfTheDay() {
     className="fixed bottom-28 left-1/2 z-40 w-[calc(100%-2rem)] max-w-md -translate-x-1/2 rounded-2xl border border-[var(--brand)]/35 bg-[#10233c]/95 p-4 shadow-[0_12px_45px_rgba(0,0,0,.6)] backdrop-blur-xl md:bottom-6">
     <div className="flex items-start justify-between gap-3">
       <div className="flex items-center gap-2 text-xs font-extrabold uppercase tracking-widest text-[var(--brand)]">
-        <BookOpen size={17} /> Palavra do Dia
+        <BookOpen size={17} /> Palavra do Dia <span className="ml-1 text-[10px] normal-case tracking-normal text-slate-300">{date.slice(8,10)}/{date.slice(5,7)}/{date.slice(0,4)}</span>
       </div>
       <button type="button" aria-label="Fechar Palavra do Dia até amanhã" title="Não mostrar mais hoje"
         onClick={close} className="grid size-9 shrink-0 place-items-center rounded-xl border border-white/15 text-white/75 hover:text-white">
