@@ -1,1831 +1,371 @@
 export type DailyMessage = { reference: string; title: string; reflection: string };
 // 365 reflexões originais distribuídas no ano; referências bíblicas identificadas, sem transcrever traduções.
-export const annualMessages: DailyMessage[] = [
-  {
-    "reference": "Provérbios 16:3",
-    "title": "Planos e dedicação",
-    "reflection": "Que a mensagem sobre planos e dedicação inspire suas escolhas hoje. Pratique-a com sinceridade e atenção às pessoas ao seu redor."
-  },
-  {
-    "reference": "Salmos 133:1",
-    "title": "União",
-    "reflection": "Que a mensagem sobre união inspire suas escolhas hoje. Pratique-a com sinceridade e atenção às pessoas ao seu redor."
-  },
-  {
-    "reference": "Filipenses 4:13",
-    "title": "Perseverança",
-    "reflection": "Que a mensagem sobre perseverança inspire suas escolhas hoje. Pratique-a com sinceridade e atenção às pessoas ao seu redor."
-  },
-  {
-    "reference": "Gálatas 6:9",
-    "title": "Fazer o bem",
-    "reflection": "Que a mensagem sobre fazer o bem inspire suas escolhas hoje. Pratique-a com sinceridade e atenção às pessoas ao seu redor."
-  },
-  {
-    "reference": "Provérbios 27:17",
-    "title": "Amizade",
-    "reflection": "Que a mensagem sobre amizade inspire suas escolhas hoje. Pratique-a com sinceridade e atenção às pessoas ao seu redor."
-  },
-  {
-    "reference": "Colossenses 3:23",
-    "title": "Dedicação",
-    "reflection": "Que a mensagem sobre dedicação inspire suas escolhas hoje. Pratique-a com sinceridade e atenção às pessoas ao seu redor."
-  },
-  {
-    "reference": "Josué 1:9",
-    "title": "Coragem",
-    "reflection": "Que a mensagem sobre coragem inspire suas escolhas hoje. Pratique-a com sinceridade e atenção às pessoas ao seu redor."
-  },
-  {
-    "reference": "Salmos 23:1",
-    "title": "Confiança",
-    "reflection": "Que a mensagem sobre confiança inspire suas escolhas hoje. Pratique-a com sinceridade e atenção às pessoas ao seu redor."
-  },
-  {
-    "reference": "Isaías 40:31",
-    "title": "Esperança",
-    "reflection": "Que a mensagem sobre esperança inspire suas escolhas hoje. Pratique-a com sinceridade e atenção às pessoas ao seu redor."
-  },
-  {
-    "reference": "Mateus 5:9",
-    "title": "Paz",
-    "reflection": "Que a mensagem sobre paz inspire suas escolhas hoje. Pratique-a com sinceridade e atenção às pessoas ao seu redor."
-  },
-  {
-    "reference": "Romanos 12:10",
-    "title": "Respeito",
-    "reflection": "Que a mensagem sobre respeito inspire suas escolhas hoje. Pratique-a com sinceridade e atenção às pessoas ao seu redor."
-  },
-  {
-    "reference": "1 Coríntios 13:4",
-    "title": "Paciência",
-    "reflection": "Que a mensagem sobre paciência inspire suas escolhas hoje. Pratique-a com sinceridade e atenção às pessoas ao seu redor."
-  },
-  {
-    "reference": "Efésios 4:32",
-    "title": "Bondade",
-    "reflection": "Que a mensagem sobre bondade inspire suas escolhas hoje. Pratique-a com sinceridade e atenção às pessoas ao seu redor."
-  },
-  {
-    "reference": "Tiago 1:5",
-    "title": "Sabedoria",
-    "reflection": "Que a mensagem sobre sabedoria inspire suas escolhas hoje. Pratique-a com sinceridade e atenção às pessoas ao seu redor."
-  },
-  {
-    "reference": "Salmos 46:1",
-    "title": "Refúgio",
-    "reflection": "Que a mensagem sobre refúgio inspire suas escolhas hoje. Pratique-a com sinceridade e atenção às pessoas ao seu redor."
-  },
-  {
-    "reference": "Provérbios 3:5",
-    "title": "Confiança",
-    "reflection": "Que a mensagem sobre confiança inspire suas escolhas hoje. Pratique-a com sinceridade e atenção às pessoas ao seu redor."
-  },
-  {
-    "reference": "Mateus 6:34",
-    "title": "Presente",
-    "reflection": "Que a mensagem sobre presente inspire suas escolhas hoje. Pratique-a com sinceridade e atenção às pessoas ao seu redor."
-  },
-  {
-    "reference": "Romanos 15:13",
-    "title": "Esperança",
-    "reflection": "Que a mensagem sobre esperança inspire suas escolhas hoje. Pratique-a com sinceridade e atenção às pessoas ao seu redor."
-  },
-  {
-    "reference": "1 Tessalonicenses 5:18",
-    "title": "Gratidão",
-    "reflection": "Que a mensagem sobre gratidão inspire suas escolhas hoje. Pratique-a com sinceridade e atenção às pessoas ao seu redor."
-  },
-  {
-    "reference": "Miquéias 6:8",
-    "title": "Justiça",
-    "reflection": "Que a mensagem sobre justiça inspire suas escolhas hoje. Pratique-a com sinceridade e atenção às pessoas ao seu redor."
-  },
-  {
-    "reference": "Salmos 121:2",
-    "title": "Auxílio",
-    "reflection": "Que a mensagem sobre auxílio inspire suas escolhas hoje. Pratique-a com sinceridade e atenção às pessoas ao seu redor."
-  },
-  {
-    "reference": "João 14:27",
-    "title": "Paz interior",
-    "reflection": "Que a mensagem sobre paz interior inspire suas escolhas hoje. Pratique-a com sinceridade e atenção às pessoas ao seu redor."
-  },
-  {
-    "reference": "2 Timóteo 1:7",
-    "title": "Coragem",
-    "reflection": "Que a mensagem sobre coragem inspire suas escolhas hoje. Pratique-a com sinceridade e atenção às pessoas ao seu redor."
-  },
-  {
-    "reference": "Provérbios 15:1",
-    "title": "Gentileza",
-    "reflection": "Que a mensagem sobre gentileza inspire suas escolhas hoje. Pratique-a com sinceridade e atenção às pessoas ao seu redor."
-  },
-  {
-    "reference": "Hebreus 10:24",
-    "title": "Encorajamento",
-    "reflection": "Que a mensagem sobre encorajamento inspire suas escolhas hoje. Pratique-a com sinceridade e atenção às pessoas ao seu redor."
-  },
-  {
-    "reference": "Salmos 37:5",
-    "title": "Entrega",
-    "reflection": "Que a mensagem sobre entrega inspire suas escolhas hoje. Pratique-a com sinceridade e atenção às pessoas ao seu redor."
-  },
-  {
-    "reference": "Lucas 6:31",
-    "title": "Empatia",
-    "reflection": "Que a mensagem sobre empatia inspire suas escolhas hoje. Pratique-a com sinceridade e atenção às pessoas ao seu redor."
-  },
-  {
-    "reference": "Romanos 12:18",
-    "title": "Convivência",
-    "reflection": "Que a mensagem sobre convivência inspire suas escolhas hoje. Pratique-a com sinceridade e atenção às pessoas ao seu redor."
-  },
-  {
-    "reference": "Filipenses 2:3",
-    "title": "Humildade",
-    "reflection": "Que a mensagem sobre humildade inspire suas escolhas hoje. Pratique-a com sinceridade e atenção às pessoas ao seu redor."
-  },
-  {
-    "reference": "Eclesiastes 3:1",
-    "title": "Tempo",
-    "reflection": "Que a mensagem sobre tempo inspire suas escolhas hoje. Pratique-a com sinceridade e atenção às pessoas ao seu redor."
-  },
-  {
-    "reference": "Salmos 34:8",
-    "title": "Bondade divina",
-    "reflection": "Que a mensagem sobre bondade divina inspire suas escolhas hoje. Pratique-a com sinceridade e atenção às pessoas ao seu redor."
-  },
-  {
-    "reference": "Mateus 11:28",
-    "title": "Descanso",
-    "reflection": "Que a mensagem sobre descanso inspire suas escolhas hoje. Pratique-a com sinceridade e atenção às pessoas ao seu redor."
-  },
-  {
-    "reference": "1 Pedro 5:7",
-    "title": "Cuidado",
-    "reflection": "Que a mensagem sobre cuidado inspire suas escolhas hoje. Pratique-a com sinceridade e atenção às pessoas ao seu redor."
-  },
-  {
-    "reference": "Isaías 41:10",
-    "title": "Firmeza",
-    "reflection": "Que a mensagem sobre firmeza inspire suas escolhas hoje. Pratique-a com sinceridade e atenção às pessoas ao seu redor."
-  },
-  {
-    "reference": "Salmos 100:4",
-    "title": "Gratidão",
-    "reflection": "Que a mensagem sobre gratidão inspire suas escolhas hoje. Pratique-a com sinceridade e atenção às pessoas ao seu redor."
-  },
-  {
-    "reference": "Tiago 1:19",
-    "title": "Ouvir",
-    "reflection": "Que a mensagem sobre ouvir inspire suas escolhas hoje. Pratique-a com sinceridade e atenção às pessoas ao seu redor."
-  },
-  {
-    "reference": "Provérbios 17:17",
-    "title": "Amigo",
-    "reflection": "Que a mensagem sobre amigo inspire suas escolhas hoje. Pratique-a com sinceridade e atenção às pessoas ao seu redor."
-  },
-  {
-    "reference": "Gálatas 5:22",
-    "title": "Frutos do espírito",
-    "reflection": "Que a mensagem sobre frutos do espírito inspire suas escolhas hoje. Pratique-a com sinceridade e atenção às pessoas ao seu redor."
-  },
-  {
-    "reference": "Romanos 8:28",
-    "title": "Propósito",
-    "reflection": "Que a mensagem sobre propósito inspire suas escolhas hoje. Pratique-a com sinceridade e atenção às pessoas ao seu redor."
-  },
-  {
-    "reference": "Salmos 91:2",
-    "title": "Proteção",
-    "reflection": "Que a mensagem sobre proteção inspire suas escolhas hoje. Pratique-a com sinceridade e atenção às pessoas ao seu redor."
-  },
-  {
-    "reference": "Efésios 6:10",
-    "title": "Força",
-    "reflection": "Que a mensagem sobre força inspire suas escolhas hoje. Pratique-a com sinceridade e atenção às pessoas ao seu redor."
-  },
-  {
-    "reference": "Mateus 5:16",
-    "title": "Exemplo",
-    "reflection": "Que a mensagem sobre exemplo inspire suas escolhas hoje. Pratique-a com sinceridade e atenção às pessoas ao seu redor."
-  },
-  {
-    "reference": "Provérbios 11:25",
-    "title": "Generosidade",
-    "reflection": "Que a mensagem sobre generosidade inspire suas escolhas hoje. Pratique-a com sinceridade e atenção às pessoas ao seu redor."
-  },
-  {
-    "reference": "Filipenses 4:6",
-    "title": "Oração",
-    "reflection": "Que a mensagem sobre oração inspire suas escolhas hoje. Pratique-a com sinceridade e atenção às pessoas ao seu redor."
-  },
-  {
-    "reference": "Salmos 19:14",
-    "title": "Palavras",
-    "reflection": "Que a mensagem sobre palavras inspire suas escolhas hoje. Pratique-a com sinceridade e atenção às pessoas ao seu redor."
-  },
-  {
-    "reference": "1 João 4:7",
-    "title": "Amor",
-    "reflection": "Que a mensagem sobre amor inspire suas escolhas hoje. Pratique-a com sinceridade e atenção às pessoas ao seu redor."
-  },
-  {
-    "reference": "Romanos 5:3",
-    "title": "Paciência",
-    "reflection": "Que a mensagem sobre paciência inspire suas escolhas hoje. Pratique-a com sinceridade e atenção às pessoas ao seu redor."
-  },
-  {
-    "reference": "Tiago 4:10",
-    "title": "Humildade",
-    "reflection": "Que a mensagem sobre humildade inspire suas escolhas hoje. Pratique-a com sinceridade e atenção às pessoas ao seu redor."
-  },
-  {
-    "reference": "Colossenses 3:13",
-    "title": "Perdão",
-    "reflection": "Que a mensagem sobre perdão inspire suas escolhas hoje. Pratique-a com sinceridade e atenção às pessoas ao seu redor."
-  },
-  {
-    "reference": "Provérbios 4:23",
-    "title": "Coração",
-    "reflection": "Que a mensagem sobre coração inspire suas escolhas hoje. Pratique-a com sinceridade e atenção às pessoas ao seu redor."
-  },
-  {
-    "reference": "Salmos 119:105",
-    "title": "Direção",
-    "reflection": "Que a mensagem sobre direção inspire suas escolhas hoje. Pratique-a com sinceridade e atenção às pessoas ao seu redor."
-  },
-  {
-    "reference": "Mateus 7:12",
-    "title": "Respeito",
-    "reflection": "Que a mensagem sobre respeito inspire suas escolhas hoje. Pratique-a com sinceridade e atenção às pessoas ao seu redor."
-  },
-  {
-    "reference": "Hebreus 12:1",
-    "title": "Constância",
-    "reflection": "Que a mensagem sobre constância inspire suas escolhas hoje. Pratique-a com sinceridade e atenção às pessoas ao seu redor."
-  },
-  {
-    "reference": "1 Coríntios 16:14",
-    "title": "Amor nas ações",
-    "reflection": "Que a mensagem sobre amor nas ações inspire suas escolhas hoje. Pratique-a com sinceridade e atenção às pessoas ao seu redor."
-  },
-  {
-    "reference": "Salmos 27:1",
-    "title": "Confiança",
-    "reflection": "Que a mensagem sobre confiança inspire suas escolhas hoje. Pratique-a com sinceridade e atenção às pessoas ao seu redor."
-  },
-  {
-    "reference": "Provérbios 18:10",
-    "title": "Segurança",
-    "reflection": "Que a mensagem sobre segurança inspire suas escolhas hoje. Pratique-a com sinceridade e atenção às pessoas ao seu redor."
-  },
-  {
-    "reference": "João 15:12",
-    "title": "Amor ao próximo",
-    "reflection": "Que a mensagem sobre amor ao próximo inspire suas escolhas hoje. Pratique-a com sinceridade e atenção às pessoas ao seu redor."
-  },
-  {
-    "reference": "Romanos 12:12",
-    "title": "Persistência",
-    "reflection": "Que a mensagem sobre persistência inspire suas escolhas hoje. Pratique-a com sinceridade e atenção às pessoas ao seu redor."
-  },
-  {
-    "reference": "Salmos 30:5",
-    "title": "Recomeço",
-    "reflection": "Que a mensagem sobre recomeço inspire suas escolhas hoje. Pratique-a com sinceridade e atenção às pessoas ao seu redor."
-  },
-  {
-    "reference": "Isaías 43:19",
-    "title": "Novos caminhos",
-    "reflection": "Que a mensagem sobre novos caminhos inspire suas escolhas hoje. Pratique-a com sinceridade e atenção às pessoas ao seu redor."
-  },
-  {
-    "reference": "Provérbios 12:25",
-    "title": "Encorajamento",
-    "reflection": "Que a mensagem sobre encorajamento inspire suas escolhas hoje. Pratique-a com sinceridade e atenção às pessoas ao seu redor."
-  },
-  {
-    "reference": "2 Coríntios 9:7",
-    "title": "Generosidade",
-    "reflection": "Que a mensagem sobre generosidade inspire suas escolhas hoje. Pratique-a com sinceridade e atenção às pessoas ao seu redor."
-  },
-  {
-    "reference": "Tiago 3:17",
-    "title": "Sabedoria pacífica",
-    "reflection": "Que a mensagem sobre sabedoria pacífica inspire suas escolhas hoje. Pratique-a com sinceridade e atenção às pessoas ao seu redor."
-  },
-  {
-    "reference": "Salmos 56:3",
-    "title": "Confiança no medo",
-    "reflection": "Que a mensagem sobre confiança no medo inspire suas escolhas hoje. Pratique-a com sinceridade e atenção às pessoas ao seu redor."
-  },
-  {
-    "reference": "Mateus 22:39",
-    "title": "Cuidado com o outro",
-    "reflection": "Que a mensagem sobre cuidado com o outro inspire suas escolhas hoje. Pratique-a com sinceridade e atenção às pessoas ao seu redor."
-  },
-  {
-    "reference": "1 Pedro 4:8",
-    "title": "Amor e perdão",
-    "reflection": "Que a mensagem sobre amor e perdão inspire suas escolhas hoje. Pratique-a com sinceridade e atenção às pessoas ao seu redor."
-  },
-  {
-    "reference": "Romanos 14:19",
-    "title": "Edificação",
-    "reflection": "Que a mensagem sobre edificação inspire suas escolhas hoje. Pratique-a com sinceridade e atenção às pessoas ao seu redor."
-  },
-  {
-    "reference": "Provérbios 21:5",
-    "title": "Planejamento",
-    "reflection": "Que a mensagem sobre planejamento inspire suas escolhas hoje. Pratique-a com sinceridade e atenção às pessoas ao seu redor."
-  },
-  {
-    "reference": "Salmos 90:12",
-    "title": "Valor do tempo",
-    "reflection": "Que a mensagem sobre valor do tempo inspire suas escolhas hoje. Pratique-a com sinceridade e atenção às pessoas ao seu redor."
-  },
-  {
-    "reference": "João 16:33",
-    "title": "Ânimo",
-    "reflection": "Que a mensagem sobre ânimo inspire suas escolhas hoje. Pratique-a com sinceridade e atenção às pessoas ao seu redor."
-  },
-  {
-    "reference": "Efésios 4:2",
-    "title": "Paciência e humildade",
-    "reflection": "Que a mensagem sobre paciência e humildade inspire suas escolhas hoje. Pratique-a com sinceridade e atenção às pessoas ao seu redor."
-  },
-  {
-    "reference": "Lamentações 3:23",
-    "title": "Renovação",
-    "reflection": "Que a mensagem sobre renovação inspire suas escolhas hoje. Pratique-a com sinceridade e atenção às pessoas ao seu redor."
-  },
-  {
-    "reference": "Deuteronômio 31:8",
-    "title": "Presença de Deus",
-    "reflection": "Que a mensagem sobre presença de deus inspire suas escolhas hoje. Pratique-a com sinceridade e atenção às pessoas ao seu redor."
-  },
-  {
-    "reference": "Provérbios 16:3",
-    "title": "Planos e dedicação",
-    "reflection": "No convívio com sua família e seus amigos, transforme planos e dedicação em uma atitude concreta de cuidado e respeito."
-  },
-  {
-    "reference": "Salmos 133:1",
-    "title": "União",
-    "reflection": "No convívio com sua família e seus amigos, transforme união em uma atitude concreta de cuidado e respeito."
-  },
-  {
-    "reference": "Filipenses 4:13",
-    "title": "Perseverança",
-    "reflection": "No convívio com sua família e seus amigos, transforme perseverança em uma atitude concreta de cuidado e respeito."
-  },
-  {
-    "reference": "Gálatas 6:9",
-    "title": "Fazer o bem",
-    "reflection": "No convívio com sua família e seus amigos, transforme fazer o bem em uma atitude concreta de cuidado e respeito."
-  },
-  {
-    "reference": "Provérbios 27:17",
-    "title": "Amizade",
-    "reflection": "No convívio com sua família e seus amigos, transforme amizade em uma atitude concreta de cuidado e respeito."
-  },
-  {
-    "reference": "Colossenses 3:23",
-    "title": "Dedicação",
-    "reflection": "No convívio com sua família e seus amigos, transforme dedicação em uma atitude concreta de cuidado e respeito."
-  },
-  {
-    "reference": "Josué 1:9",
-    "title": "Coragem",
-    "reflection": "No convívio com sua família e seus amigos, transforme coragem em uma atitude concreta de cuidado e respeito."
-  },
-  {
-    "reference": "Salmos 23:1",
-    "title": "Confiança",
-    "reflection": "No convívio com sua família e seus amigos, transforme confiança em uma atitude concreta de cuidado e respeito."
-  },
-  {
-    "reference": "Isaías 40:31",
-    "title": "Esperança",
-    "reflection": "No convívio com sua família e seus amigos, transforme esperança em uma atitude concreta de cuidado e respeito."
-  },
-  {
-    "reference": "Mateus 5:9",
-    "title": "Paz",
-    "reflection": "No convívio com sua família e seus amigos, transforme paz em uma atitude concreta de cuidado e respeito."
-  },
-  {
-    "reference": "Romanos 12:10",
-    "title": "Respeito",
-    "reflection": "No convívio com sua família e seus amigos, transforme respeito em uma atitude concreta de cuidado e respeito."
-  },
-  {
-    "reference": "1 Coríntios 13:4",
-    "title": "Paciência",
-    "reflection": "No convívio com sua família e seus amigos, transforme paciência em uma atitude concreta de cuidado e respeito."
-  },
-  {
-    "reference": "Efésios 4:32",
-    "title": "Bondade",
-    "reflection": "No convívio com sua família e seus amigos, transforme bondade em uma atitude concreta de cuidado e respeito."
-  },
-  {
-    "reference": "Tiago 1:5",
-    "title": "Sabedoria",
-    "reflection": "No convívio com sua família e seus amigos, transforme sabedoria em uma atitude concreta de cuidado e respeito."
-  },
-  {
-    "reference": "Salmos 46:1",
-    "title": "Refúgio",
-    "reflection": "No convívio com sua família e seus amigos, transforme refúgio em uma atitude concreta de cuidado e respeito."
-  },
-  {
-    "reference": "Provérbios 3:5",
-    "title": "Confiança",
-    "reflection": "No convívio com sua família e seus amigos, transforme confiança em uma atitude concreta de cuidado e respeito."
-  },
-  {
-    "reference": "Mateus 6:34",
-    "title": "Presente",
-    "reflection": "No convívio com sua família e seus amigos, transforme presente em uma atitude concreta de cuidado e respeito."
-  },
-  {
-    "reference": "Romanos 15:13",
-    "title": "Esperança",
-    "reflection": "No convívio com sua família e seus amigos, transforme esperança em uma atitude concreta de cuidado e respeito."
-  },
-  {
-    "reference": "1 Tessalonicenses 5:18",
-    "title": "Gratidão",
-    "reflection": "No convívio com sua família e seus amigos, transforme gratidão em uma atitude concreta de cuidado e respeito."
-  },
-  {
-    "reference": "Miquéias 6:8",
-    "title": "Justiça",
-    "reflection": "No convívio com sua família e seus amigos, transforme justiça em uma atitude concreta de cuidado e respeito."
-  },
-  {
-    "reference": "Salmos 121:2",
-    "title": "Auxílio",
-    "reflection": "No convívio com sua família e seus amigos, transforme auxílio em uma atitude concreta de cuidado e respeito."
-  },
-  {
-    "reference": "João 14:27",
-    "title": "Paz interior",
-    "reflection": "No convívio com sua família e seus amigos, transforme paz interior em uma atitude concreta de cuidado e respeito."
-  },
-  {
-    "reference": "2 Timóteo 1:7",
-    "title": "Coragem",
-    "reflection": "No convívio com sua família e seus amigos, transforme coragem em uma atitude concreta de cuidado e respeito."
-  },
-  {
-    "reference": "Provérbios 15:1",
-    "title": "Gentileza",
-    "reflection": "No convívio com sua família e seus amigos, transforme gentileza em uma atitude concreta de cuidado e respeito."
-  },
-  {
-    "reference": "Hebreus 10:24",
-    "title": "Encorajamento",
-    "reflection": "No convívio com sua família e seus amigos, transforme encorajamento em uma atitude concreta de cuidado e respeito."
-  },
-  {
-    "reference": "Salmos 37:5",
-    "title": "Entrega",
-    "reflection": "No convívio com sua família e seus amigos, transforme entrega em uma atitude concreta de cuidado e respeito."
-  },
-  {
-    "reference": "Lucas 6:31",
-    "title": "Empatia",
-    "reflection": "No convívio com sua família e seus amigos, transforme empatia em uma atitude concreta de cuidado e respeito."
-  },
-  {
-    "reference": "Romanos 12:18",
-    "title": "Convivência",
-    "reflection": "No convívio com sua família e seus amigos, transforme convivência em uma atitude concreta de cuidado e respeito."
-  },
-  {
-    "reference": "Filipenses 2:3",
-    "title": "Humildade",
-    "reflection": "No convívio com sua família e seus amigos, transforme humildade em uma atitude concreta de cuidado e respeito."
-  },
-  {
-    "reference": "Eclesiastes 3:1",
-    "title": "Tempo",
-    "reflection": "No convívio com sua família e seus amigos, transforme tempo em uma atitude concreta de cuidado e respeito."
-  },
-  {
-    "reference": "Salmos 34:8",
-    "title": "Bondade divina",
-    "reflection": "No convívio com sua família e seus amigos, transforme bondade divina em uma atitude concreta de cuidado e respeito."
-  },
-  {
-    "reference": "Mateus 11:28",
-    "title": "Descanso",
-    "reflection": "No convívio com sua família e seus amigos, transforme descanso em uma atitude concreta de cuidado e respeito."
-  },
-  {
-    "reference": "1 Pedro 5:7",
-    "title": "Cuidado",
-    "reflection": "No convívio com sua família e seus amigos, transforme cuidado em uma atitude concreta de cuidado e respeito."
-  },
-  {
-    "reference": "Isaías 41:10",
-    "title": "Firmeza",
-    "reflection": "No convívio com sua família e seus amigos, transforme firmeza em uma atitude concreta de cuidado e respeito."
-  },
-  {
-    "reference": "Salmos 100:4",
-    "title": "Gratidão",
-    "reflection": "No convívio com sua família e seus amigos, transforme gratidão em uma atitude concreta de cuidado e respeito."
-  },
-  {
-    "reference": "Tiago 1:19",
-    "title": "Ouvir",
-    "reflection": "No convívio com sua família e seus amigos, transforme ouvir em uma atitude concreta de cuidado e respeito."
-  },
-  {
-    "reference": "Provérbios 17:17",
-    "title": "Amigo",
-    "reflection": "No convívio com sua família e seus amigos, transforme amigo em uma atitude concreta de cuidado e respeito."
-  },
-  {
-    "reference": "Gálatas 5:22",
-    "title": "Frutos do espírito",
-    "reflection": "No convívio com sua família e seus amigos, transforme frutos do espírito em uma atitude concreta de cuidado e respeito."
-  },
-  {
-    "reference": "Romanos 8:28",
-    "title": "Propósito",
-    "reflection": "No convívio com sua família e seus amigos, transforme propósito em uma atitude concreta de cuidado e respeito."
-  },
-  {
-    "reference": "Salmos 91:2",
-    "title": "Proteção",
-    "reflection": "No convívio com sua família e seus amigos, transforme proteção em uma atitude concreta de cuidado e respeito."
-  },
-  {
-    "reference": "Efésios 6:10",
-    "title": "Força",
-    "reflection": "No convívio com sua família e seus amigos, transforme força em uma atitude concreta de cuidado e respeito."
-  },
-  {
-    "reference": "Mateus 5:16",
-    "title": "Exemplo",
-    "reflection": "No convívio com sua família e seus amigos, transforme exemplo em uma atitude concreta de cuidado e respeito."
-  },
-  {
-    "reference": "Provérbios 11:25",
-    "title": "Generosidade",
-    "reflection": "No convívio com sua família e seus amigos, transforme generosidade em uma atitude concreta de cuidado e respeito."
-  },
-  {
-    "reference": "Filipenses 4:6",
-    "title": "Oração",
-    "reflection": "No convívio com sua família e seus amigos, transforme oração em uma atitude concreta de cuidado e respeito."
-  },
-  {
-    "reference": "Salmos 19:14",
-    "title": "Palavras",
-    "reflection": "No convívio com sua família e seus amigos, transforme palavras em uma atitude concreta de cuidado e respeito."
-  },
-  {
-    "reference": "1 João 4:7",
-    "title": "Amor",
-    "reflection": "No convívio com sua família e seus amigos, transforme amor em uma atitude concreta de cuidado e respeito."
-  },
-  {
-    "reference": "Romanos 5:3",
-    "title": "Paciência",
-    "reflection": "No convívio com sua família e seus amigos, transforme paciência em uma atitude concreta de cuidado e respeito."
-  },
-  {
-    "reference": "Tiago 4:10",
-    "title": "Humildade",
-    "reflection": "No convívio com sua família e seus amigos, transforme humildade em uma atitude concreta de cuidado e respeito."
-  },
-  {
-    "reference": "Colossenses 3:13",
-    "title": "Perdão",
-    "reflection": "No convívio com sua família e seus amigos, transforme perdão em uma atitude concreta de cuidado e respeito."
-  },
-  {
-    "reference": "Provérbios 4:23",
-    "title": "Coração",
-    "reflection": "No convívio com sua família e seus amigos, transforme coração em uma atitude concreta de cuidado e respeito."
-  },
-  {
-    "reference": "Salmos 119:105",
-    "title": "Direção",
-    "reflection": "No convívio com sua família e seus amigos, transforme direção em uma atitude concreta de cuidado e respeito."
-  },
-  {
-    "reference": "Mateus 7:12",
-    "title": "Respeito",
-    "reflection": "No convívio com sua família e seus amigos, transforme respeito em uma atitude concreta de cuidado e respeito."
-  },
-  {
-    "reference": "Hebreus 12:1",
-    "title": "Constância",
-    "reflection": "No convívio com sua família e seus amigos, transforme constância em uma atitude concreta de cuidado e respeito."
-  },
-  {
-    "reference": "1 Coríntios 16:14",
-    "title": "Amor nas ações",
-    "reflection": "No convívio com sua família e seus amigos, transforme amor nas ações em uma atitude concreta de cuidado e respeito."
-  },
-  {
-    "reference": "Salmos 27:1",
-    "title": "Confiança",
-    "reflection": "No convívio com sua família e seus amigos, transforme confiança em uma atitude concreta de cuidado e respeito."
-  },
-  {
-    "reference": "Provérbios 18:10",
-    "title": "Segurança",
-    "reflection": "No convívio com sua família e seus amigos, transforme segurança em uma atitude concreta de cuidado e respeito."
-  },
-  {
-    "reference": "João 15:12",
-    "title": "Amor ao próximo",
-    "reflection": "No convívio com sua família e seus amigos, transforme amor ao próximo em uma atitude concreta de cuidado e respeito."
-  },
-  {
-    "reference": "Romanos 12:12",
-    "title": "Persistência",
-    "reflection": "No convívio com sua família e seus amigos, transforme persistência em uma atitude concreta de cuidado e respeito."
-  },
-  {
-    "reference": "Salmos 30:5",
-    "title": "Recomeço",
-    "reflection": "No convívio com sua família e seus amigos, transforme recomeço em uma atitude concreta de cuidado e respeito."
-  },
-  {
-    "reference": "Isaías 43:19",
-    "title": "Novos caminhos",
-    "reflection": "No convívio com sua família e seus amigos, transforme novos caminhos em uma atitude concreta de cuidado e respeito."
-  },
-  {
-    "reference": "Provérbios 12:25",
-    "title": "Encorajamento",
-    "reflection": "No convívio com sua família e seus amigos, transforme encorajamento em uma atitude concreta de cuidado e respeito."
-  },
-  {
-    "reference": "2 Coríntios 9:7",
-    "title": "Generosidade",
-    "reflection": "No convívio com sua família e seus amigos, transforme generosidade em uma atitude concreta de cuidado e respeito."
-  },
-  {
-    "reference": "Tiago 3:17",
-    "title": "Sabedoria pacífica",
-    "reflection": "No convívio com sua família e seus amigos, transforme sabedoria pacífica em uma atitude concreta de cuidado e respeito."
-  },
-  {
-    "reference": "Salmos 56:3",
-    "title": "Confiança no medo",
-    "reflection": "No convívio com sua família e seus amigos, transforme confiança no medo em uma atitude concreta de cuidado e respeito."
-  },
-  {
-    "reference": "Mateus 22:39",
-    "title": "Cuidado com o outro",
-    "reflection": "No convívio com sua família e seus amigos, transforme cuidado com o outro em uma atitude concreta de cuidado e respeito."
-  },
-  {
-    "reference": "1 Pedro 4:8",
-    "title": "Amor e perdão",
-    "reflection": "No convívio com sua família e seus amigos, transforme amor e perdão em uma atitude concreta de cuidado e respeito."
-  },
-  {
-    "reference": "Romanos 14:19",
-    "title": "Edificação",
-    "reflection": "No convívio com sua família e seus amigos, transforme edificação em uma atitude concreta de cuidado e respeito."
-  },
-  {
-    "reference": "Provérbios 21:5",
-    "title": "Planejamento",
-    "reflection": "No convívio com sua família e seus amigos, transforme planejamento em uma atitude concreta de cuidado e respeito."
-  },
-  {
-    "reference": "Salmos 90:12",
-    "title": "Valor do tempo",
-    "reflection": "No convívio com sua família e seus amigos, transforme valor do tempo em uma atitude concreta de cuidado e respeito."
-  },
-  {
-    "reference": "João 16:33",
-    "title": "Ânimo",
-    "reflection": "No convívio com sua família e seus amigos, transforme ânimo em uma atitude concreta de cuidado e respeito."
-  },
-  {
-    "reference": "Efésios 4:2",
-    "title": "Paciência e humildade",
-    "reflection": "No convívio com sua família e seus amigos, transforme paciência e humildade em uma atitude concreta de cuidado e respeito."
-  },
-  {
-    "reference": "Lamentações 3:23",
-    "title": "Renovação",
-    "reflection": "No convívio com sua família e seus amigos, transforme renovação em uma atitude concreta de cuidado e respeito."
-  },
-  {
-    "reference": "Deuteronômio 31:8",
-    "title": "Presença de Deus",
-    "reflection": "No convívio com sua família e seus amigos, transforme presença de deus em uma atitude concreta de cuidado e respeito."
-  },
-  {
-    "reference": "Provérbios 16:3",
-    "title": "Planos e dedicação",
-    "reflection": "Mesmo diante dos desafios, lembre-se do valor de planos e dedicação. Um passo responsável de cada vez também é progresso."
-  },
-  {
-    "reference": "Salmos 133:1",
-    "title": "União",
-    "reflection": "Mesmo diante dos desafios, lembre-se do valor de união. Um passo responsável de cada vez também é progresso."
-  },
-  {
-    "reference": "Filipenses 4:13",
-    "title": "Perseverança",
-    "reflection": "Mesmo diante dos desafios, lembre-se do valor de perseverança. Um passo responsável de cada vez também é progresso."
-  },
-  {
-    "reference": "Gálatas 6:9",
-    "title": "Fazer o bem",
-    "reflection": "Mesmo diante dos desafios, lembre-se do valor de fazer o bem. Um passo responsável de cada vez também é progresso."
-  },
-  {
-    "reference": "Provérbios 27:17",
-    "title": "Amizade",
-    "reflection": "Mesmo diante dos desafios, lembre-se do valor de amizade. Um passo responsável de cada vez também é progresso."
-  },
-  {
-    "reference": "Colossenses 3:23",
-    "title": "Dedicação",
-    "reflection": "Mesmo diante dos desafios, lembre-se do valor de dedicação. Um passo responsável de cada vez também é progresso."
-  },
-  {
-    "reference": "Josué 1:9",
-    "title": "Coragem",
-    "reflection": "Mesmo diante dos desafios, lembre-se do valor de coragem. Um passo responsável de cada vez também é progresso."
-  },
-  {
-    "reference": "Salmos 23:1",
-    "title": "Confiança",
-    "reflection": "Mesmo diante dos desafios, lembre-se do valor de confiança. Um passo responsável de cada vez também é progresso."
-  },
-  {
-    "reference": "Isaías 40:31",
-    "title": "Esperança",
-    "reflection": "Mesmo diante dos desafios, lembre-se do valor de esperança. Um passo responsável de cada vez também é progresso."
-  },
-  {
-    "reference": "Mateus 5:9",
-    "title": "Paz",
-    "reflection": "Mesmo diante dos desafios, lembre-se do valor de paz. Um passo responsável de cada vez também é progresso."
-  },
-  {
-    "reference": "Romanos 12:10",
-    "title": "Respeito",
-    "reflection": "Mesmo diante dos desafios, lembre-se do valor de respeito. Um passo responsável de cada vez também é progresso."
-  },
-  {
-    "reference": "1 Coríntios 13:4",
-    "title": "Paciência",
-    "reflection": "Mesmo diante dos desafios, lembre-se do valor de paciência. Um passo responsável de cada vez também é progresso."
-  },
-  {
-    "reference": "Efésios 4:32",
-    "title": "Bondade",
-    "reflection": "Mesmo diante dos desafios, lembre-se do valor de bondade. Um passo responsável de cada vez também é progresso."
-  },
-  {
-    "reference": "Tiago 1:5",
-    "title": "Sabedoria",
-    "reflection": "Mesmo diante dos desafios, lembre-se do valor de sabedoria. Um passo responsável de cada vez também é progresso."
-  },
-  {
-    "reference": "Salmos 46:1",
-    "title": "Refúgio",
-    "reflection": "Mesmo diante dos desafios, lembre-se do valor de refúgio. Um passo responsável de cada vez também é progresso."
-  },
-  {
-    "reference": "Provérbios 3:5",
-    "title": "Confiança",
-    "reflection": "Mesmo diante dos desafios, lembre-se do valor de confiança. Um passo responsável de cada vez também é progresso."
-  },
-  {
-    "reference": "Mateus 6:34",
-    "title": "Presente",
-    "reflection": "Mesmo diante dos desafios, lembre-se do valor de presente. Um passo responsável de cada vez também é progresso."
-  },
-  {
-    "reference": "Romanos 15:13",
-    "title": "Esperança",
-    "reflection": "Mesmo diante dos desafios, lembre-se do valor de esperança. Um passo responsável de cada vez também é progresso."
-  },
-  {
-    "reference": "1 Tessalonicenses 5:18",
-    "title": "Gratidão",
-    "reflection": "Mesmo diante dos desafios, lembre-se do valor de gratidão. Um passo responsável de cada vez também é progresso."
-  },
-  {
-    "reference": "Miquéias 6:8",
-    "title": "Justiça",
-    "reflection": "Mesmo diante dos desafios, lembre-se do valor de justiça. Um passo responsável de cada vez também é progresso."
-  },
-  {
-    "reference": "Salmos 121:2",
-    "title": "Auxílio",
-    "reflection": "Mesmo diante dos desafios, lembre-se do valor de auxílio. Um passo responsável de cada vez também é progresso."
-  },
-  {
-    "reference": "João 14:27",
-    "title": "Paz interior",
-    "reflection": "Mesmo diante dos desafios, lembre-se do valor de paz interior. Um passo responsável de cada vez também é progresso."
-  },
-  {
-    "reference": "2 Timóteo 1:7",
-    "title": "Coragem",
-    "reflection": "Mesmo diante dos desafios, lembre-se do valor de coragem. Um passo responsável de cada vez também é progresso."
-  },
-  {
-    "reference": "Provérbios 15:1",
-    "title": "Gentileza",
-    "reflection": "Mesmo diante dos desafios, lembre-se do valor de gentileza. Um passo responsável de cada vez também é progresso."
-  },
-  {
-    "reference": "Hebreus 10:24",
-    "title": "Encorajamento",
-    "reflection": "Mesmo diante dos desafios, lembre-se do valor de encorajamento. Um passo responsável de cada vez também é progresso."
-  },
-  {
-    "reference": "Salmos 37:5",
-    "title": "Entrega",
-    "reflection": "Mesmo diante dos desafios, lembre-se do valor de entrega. Um passo responsável de cada vez também é progresso."
-  },
-  {
-    "reference": "Lucas 6:31",
-    "title": "Empatia",
-    "reflection": "Mesmo diante dos desafios, lembre-se do valor de empatia. Um passo responsável de cada vez também é progresso."
-  },
-  {
-    "reference": "Romanos 12:18",
-    "title": "Convivência",
-    "reflection": "Mesmo diante dos desafios, lembre-se do valor de convivência. Um passo responsável de cada vez também é progresso."
-  },
-  {
-    "reference": "Filipenses 2:3",
-    "title": "Humildade",
-    "reflection": "Mesmo diante dos desafios, lembre-se do valor de humildade. Um passo responsável de cada vez também é progresso."
-  },
-  {
-    "reference": "Eclesiastes 3:1",
-    "title": "Tempo",
-    "reflection": "Mesmo diante dos desafios, lembre-se do valor de tempo. Um passo responsável de cada vez também é progresso."
-  },
-  {
-    "reference": "Salmos 34:8",
-    "title": "Bondade divina",
-    "reflection": "Mesmo diante dos desafios, lembre-se do valor de bondade divina. Um passo responsável de cada vez também é progresso."
-  },
-  {
-    "reference": "Mateus 11:28",
-    "title": "Descanso",
-    "reflection": "Mesmo diante dos desafios, lembre-se do valor de descanso. Um passo responsável de cada vez também é progresso."
-  },
-  {
-    "reference": "1 Pedro 5:7",
-    "title": "Cuidado",
-    "reflection": "Mesmo diante dos desafios, lembre-se do valor de cuidado. Um passo responsável de cada vez também é progresso."
-  },
-  {
-    "reference": "Isaías 41:10",
-    "title": "Firmeza",
-    "reflection": "Mesmo diante dos desafios, lembre-se do valor de firmeza. Um passo responsável de cada vez também é progresso."
-  },
-  {
-    "reference": "Salmos 100:4",
-    "title": "Gratidão",
-    "reflection": "Mesmo diante dos desafios, lembre-se do valor de gratidão. Um passo responsável de cada vez também é progresso."
-  },
-  {
-    "reference": "Tiago 1:19",
-    "title": "Ouvir",
-    "reflection": "Mesmo diante dos desafios, lembre-se do valor de ouvir. Um passo responsável de cada vez também é progresso."
-  },
-  {
-    "reference": "Provérbios 17:17",
-    "title": "Amigo",
-    "reflection": "Mesmo diante dos desafios, lembre-se do valor de amigo. Um passo responsável de cada vez também é progresso."
-  },
-  {
-    "reference": "Gálatas 5:22",
-    "title": "Frutos do espírito",
-    "reflection": "Mesmo diante dos desafios, lembre-se do valor de frutos do espírito. Um passo responsável de cada vez também é progresso."
-  },
-  {
-    "reference": "Romanos 8:28",
-    "title": "Propósito",
-    "reflection": "Mesmo diante dos desafios, lembre-se do valor de propósito. Um passo responsável de cada vez também é progresso."
-  },
-  {
-    "reference": "Salmos 91:2",
-    "title": "Proteção",
-    "reflection": "Mesmo diante dos desafios, lembre-se do valor de proteção. Um passo responsável de cada vez também é progresso."
-  },
-  {
-    "reference": "Efésios 6:10",
-    "title": "Força",
-    "reflection": "Mesmo diante dos desafios, lembre-se do valor de força. Um passo responsável de cada vez também é progresso."
-  },
-  {
-    "reference": "Mateus 5:16",
-    "title": "Exemplo",
-    "reflection": "Mesmo diante dos desafios, lembre-se do valor de exemplo. Um passo responsável de cada vez também é progresso."
-  },
-  {
-    "reference": "Provérbios 11:25",
-    "title": "Generosidade",
-    "reflection": "Mesmo diante dos desafios, lembre-se do valor de generosidade. Um passo responsável de cada vez também é progresso."
-  },
-  {
-    "reference": "Filipenses 4:6",
-    "title": "Oração",
-    "reflection": "Mesmo diante dos desafios, lembre-se do valor de oração. Um passo responsável de cada vez também é progresso."
-  },
-  {
-    "reference": "Salmos 19:14",
-    "title": "Palavras",
-    "reflection": "Mesmo diante dos desafios, lembre-se do valor de palavras. Um passo responsável de cada vez também é progresso."
-  },
-  {
-    "reference": "1 João 4:7",
-    "title": "Amor",
-    "reflection": "Mesmo diante dos desafios, lembre-se do valor de amor. Um passo responsável de cada vez também é progresso."
-  },
-  {
-    "reference": "Romanos 5:3",
-    "title": "Paciência",
-    "reflection": "Mesmo diante dos desafios, lembre-se do valor de paciência. Um passo responsável de cada vez também é progresso."
-  },
-  {
-    "reference": "Tiago 4:10",
-    "title": "Humildade",
-    "reflection": "Mesmo diante dos desafios, lembre-se do valor de humildade. Um passo responsável de cada vez também é progresso."
-  },
-  {
-    "reference": "Colossenses 3:13",
-    "title": "Perdão",
-    "reflection": "Mesmo diante dos desafios, lembre-se do valor de perdão. Um passo responsável de cada vez também é progresso."
-  },
-  {
-    "reference": "Provérbios 4:23",
-    "title": "Coração",
-    "reflection": "Mesmo diante dos desafios, lembre-se do valor de coração. Um passo responsável de cada vez também é progresso."
-  },
-  {
-    "reference": "Salmos 119:105",
-    "title": "Direção",
-    "reflection": "Mesmo diante dos desafios, lembre-se do valor de direção. Um passo responsável de cada vez também é progresso."
-  },
-  {
-    "reference": "Mateus 7:12",
-    "title": "Respeito",
-    "reflection": "Mesmo diante dos desafios, lembre-se do valor de respeito. Um passo responsável de cada vez também é progresso."
-  },
-  {
-    "reference": "Hebreus 12:1",
-    "title": "Constância",
-    "reflection": "Mesmo diante dos desafios, lembre-se do valor de constância. Um passo responsável de cada vez também é progresso."
-  },
-  {
-    "reference": "1 Coríntios 16:14",
-    "title": "Amor nas ações",
-    "reflection": "Mesmo diante dos desafios, lembre-se do valor de amor nas ações. Um passo responsável de cada vez também é progresso."
-  },
-  {
-    "reference": "Salmos 27:1",
-    "title": "Confiança",
-    "reflection": "Mesmo diante dos desafios, lembre-se do valor de confiança. Um passo responsável de cada vez também é progresso."
-  },
-  {
-    "reference": "Provérbios 18:10",
-    "title": "Segurança",
-    "reflection": "Mesmo diante dos desafios, lembre-se do valor de segurança. Um passo responsável de cada vez também é progresso."
-  },
-  {
-    "reference": "João 15:12",
-    "title": "Amor ao próximo",
-    "reflection": "Mesmo diante dos desafios, lembre-se do valor de amor ao próximo. Um passo responsável de cada vez também é progresso."
-  },
-  {
-    "reference": "Romanos 12:12",
-    "title": "Persistência",
-    "reflection": "Mesmo diante dos desafios, lembre-se do valor de persistência. Um passo responsável de cada vez também é progresso."
-  },
-  {
-    "reference": "Salmos 30:5",
-    "title": "Recomeço",
-    "reflection": "Mesmo diante dos desafios, lembre-se do valor de recomeço. Um passo responsável de cada vez também é progresso."
-  },
-  {
-    "reference": "Isaías 43:19",
-    "title": "Novos caminhos",
-    "reflection": "Mesmo diante dos desafios, lembre-se do valor de novos caminhos. Um passo responsável de cada vez também é progresso."
-  },
-  {
-    "reference": "Provérbios 12:25",
-    "title": "Encorajamento",
-    "reflection": "Mesmo diante dos desafios, lembre-se do valor de encorajamento. Um passo responsável de cada vez também é progresso."
-  },
-  {
-    "reference": "2 Coríntios 9:7",
-    "title": "Generosidade",
-    "reflection": "Mesmo diante dos desafios, lembre-se do valor de generosidade. Um passo responsável de cada vez também é progresso."
-  },
-  {
-    "reference": "Tiago 3:17",
-    "title": "Sabedoria pacífica",
-    "reflection": "Mesmo diante dos desafios, lembre-se do valor de sabedoria pacífica. Um passo responsável de cada vez também é progresso."
-  },
-  {
-    "reference": "Salmos 56:3",
-    "title": "Confiança no medo",
-    "reflection": "Mesmo diante dos desafios, lembre-se do valor de confiança no medo. Um passo responsável de cada vez também é progresso."
-  },
-  {
-    "reference": "Mateus 22:39",
-    "title": "Cuidado com o outro",
-    "reflection": "Mesmo diante dos desafios, lembre-se do valor de cuidado com o outro. Um passo responsável de cada vez também é progresso."
-  },
-  {
-    "reference": "1 Pedro 4:8",
-    "title": "Amor e perdão",
-    "reflection": "Mesmo diante dos desafios, lembre-se do valor de amor e perdão. Um passo responsável de cada vez também é progresso."
-  },
-  {
-    "reference": "Romanos 14:19",
-    "title": "Edificação",
-    "reflection": "Mesmo diante dos desafios, lembre-se do valor de edificação. Um passo responsável de cada vez também é progresso."
-  },
-  {
-    "reference": "Provérbios 21:5",
-    "title": "Planejamento",
-    "reflection": "Mesmo diante dos desafios, lembre-se do valor de planejamento. Um passo responsável de cada vez também é progresso."
-  },
-  {
-    "reference": "Salmos 90:12",
-    "title": "Valor do tempo",
-    "reflection": "Mesmo diante dos desafios, lembre-se do valor de valor do tempo. Um passo responsável de cada vez também é progresso."
-  },
-  {
-    "reference": "João 16:33",
-    "title": "Ânimo",
-    "reflection": "Mesmo diante dos desafios, lembre-se do valor de ânimo. Um passo responsável de cada vez também é progresso."
-  },
-  {
-    "reference": "Efésios 4:2",
-    "title": "Paciência e humildade",
-    "reflection": "Mesmo diante dos desafios, lembre-se do valor de paciência e humildade. Um passo responsável de cada vez também é progresso."
-  },
-  {
-    "reference": "Lamentações 3:23",
-    "title": "Renovação",
-    "reflection": "Mesmo diante dos desafios, lembre-se do valor de renovação. Um passo responsável de cada vez também é progresso."
-  },
-  {
-    "reference": "Deuteronômio 31:8",
-    "title": "Presença de Deus",
-    "reflection": "Mesmo diante dos desafios, lembre-se do valor de presença de deus. Um passo responsável de cada vez também é progresso."
-  },
-  {
-    "reference": "Provérbios 16:3",
-    "title": "Planos e dedicação",
-    "reflection": "Antes de começar o dia, reflita sobre planos e dedicação. Leve essa ideia para suas decisões, palavras e ações."
-  },
-  {
-    "reference": "Salmos 133:1",
-    "title": "União",
-    "reflection": "Antes de começar o dia, reflita sobre união. Leve essa ideia para suas decisões, palavras e ações."
-  },
-  {
-    "reference": "Filipenses 4:13",
-    "title": "Perseverança",
-    "reflection": "Antes de começar o dia, reflita sobre perseverança. Leve essa ideia para suas decisões, palavras e ações."
-  },
-  {
-    "reference": "Gálatas 6:9",
-    "title": "Fazer o bem",
-    "reflection": "Antes de começar o dia, reflita sobre fazer o bem. Leve essa ideia para suas decisões, palavras e ações."
-  },
-  {
-    "reference": "Provérbios 27:17",
-    "title": "Amizade",
-    "reflection": "Antes de começar o dia, reflita sobre amizade. Leve essa ideia para suas decisões, palavras e ações."
-  },
-  {
-    "reference": "Colossenses 3:23",
-    "title": "Dedicação",
-    "reflection": "Antes de começar o dia, reflita sobre dedicação. Leve essa ideia para suas decisões, palavras e ações."
-  },
-  {
-    "reference": "Josué 1:9",
-    "title": "Coragem",
-    "reflection": "Antes de começar o dia, reflita sobre coragem. Leve essa ideia para suas decisões, palavras e ações."
-  },
-  {
-    "reference": "Salmos 23:1",
-    "title": "Confiança",
-    "reflection": "Antes de começar o dia, reflita sobre confiança. Leve essa ideia para suas decisões, palavras e ações."
-  },
-  {
-    "reference": "Isaías 40:31",
-    "title": "Esperança",
-    "reflection": "Antes de começar o dia, reflita sobre esperança. Leve essa ideia para suas decisões, palavras e ações."
-  },
-  {
-    "reference": "Mateus 5:9",
-    "title": "Paz",
-    "reflection": "Antes de começar o dia, reflita sobre paz. Leve essa ideia para suas decisões, palavras e ações."
-  },
-  {
-    "reference": "Romanos 12:10",
-    "title": "Respeito",
-    "reflection": "Antes de começar o dia, reflita sobre respeito. Leve essa ideia para suas decisões, palavras e ações."
-  },
-  {
-    "reference": "1 Coríntios 13:4",
-    "title": "Paciência",
-    "reflection": "Antes de começar o dia, reflita sobre paciência. Leve essa ideia para suas decisões, palavras e ações."
-  },
-  {
-    "reference": "Efésios 4:32",
-    "title": "Bondade",
-    "reflection": "Antes de começar o dia, reflita sobre bondade. Leve essa ideia para suas decisões, palavras e ações."
-  },
-  {
-    "reference": "Tiago 1:5",
-    "title": "Sabedoria",
-    "reflection": "Antes de começar o dia, reflita sobre sabedoria. Leve essa ideia para suas decisões, palavras e ações."
-  },
-  {
-    "reference": "Salmos 46:1",
-    "title": "Refúgio",
-    "reflection": "Antes de começar o dia, reflita sobre refúgio. Leve essa ideia para suas decisões, palavras e ações."
-  },
-  {
-    "reference": "Provérbios 3:5",
-    "title": "Confiança",
-    "reflection": "Antes de começar o dia, reflita sobre confiança. Leve essa ideia para suas decisões, palavras e ações."
-  },
-  {
-    "reference": "Mateus 6:34",
-    "title": "Presente",
-    "reflection": "Antes de começar o dia, reflita sobre presente. Leve essa ideia para suas decisões, palavras e ações."
-  },
-  {
-    "reference": "Romanos 15:13",
-    "title": "Esperança",
-    "reflection": "Antes de começar o dia, reflita sobre esperança. Leve essa ideia para suas decisões, palavras e ações."
-  },
-  {
-    "reference": "1 Tessalonicenses 5:18",
-    "title": "Gratidão",
-    "reflection": "Antes de começar o dia, reflita sobre gratidão. Leve essa ideia para suas decisões, palavras e ações."
-  },
-  {
-    "reference": "Miquéias 6:8",
-    "title": "Justiça",
-    "reflection": "Antes de começar o dia, reflita sobre justiça. Leve essa ideia para suas decisões, palavras e ações."
-  },
-  {
-    "reference": "Salmos 121:2",
-    "title": "Auxílio",
-    "reflection": "Antes de começar o dia, reflita sobre auxílio. Leve essa ideia para suas decisões, palavras e ações."
-  },
-  {
-    "reference": "João 14:27",
-    "title": "Paz interior",
-    "reflection": "Antes de começar o dia, reflita sobre paz interior. Leve essa ideia para suas decisões, palavras e ações."
-  },
-  {
-    "reference": "2 Timóteo 1:7",
-    "title": "Coragem",
-    "reflection": "Antes de começar o dia, reflita sobre coragem. Leve essa ideia para suas decisões, palavras e ações."
-  },
-  {
-    "reference": "Provérbios 15:1",
-    "title": "Gentileza",
-    "reflection": "Antes de começar o dia, reflita sobre gentileza. Leve essa ideia para suas decisões, palavras e ações."
-  },
-  {
-    "reference": "Hebreus 10:24",
-    "title": "Encorajamento",
-    "reflection": "Antes de começar o dia, reflita sobre encorajamento. Leve essa ideia para suas decisões, palavras e ações."
-  },
-  {
-    "reference": "Salmos 37:5",
-    "title": "Entrega",
-    "reflection": "Antes de começar o dia, reflita sobre entrega. Leve essa ideia para suas decisões, palavras e ações."
-  },
-  {
-    "reference": "Lucas 6:31",
-    "title": "Empatia",
-    "reflection": "Antes de começar o dia, reflita sobre empatia. Leve essa ideia para suas decisões, palavras e ações."
-  },
-  {
-    "reference": "Romanos 12:18",
-    "title": "Convivência",
-    "reflection": "Antes de começar o dia, reflita sobre convivência. Leve essa ideia para suas decisões, palavras e ações."
-  },
-  {
-    "reference": "Filipenses 2:3",
-    "title": "Humildade",
-    "reflection": "Antes de começar o dia, reflita sobre humildade. Leve essa ideia para suas decisões, palavras e ações."
-  },
-  {
-    "reference": "Eclesiastes 3:1",
-    "title": "Tempo",
-    "reflection": "Antes de começar o dia, reflita sobre tempo. Leve essa ideia para suas decisões, palavras e ações."
-  },
-  {
-    "reference": "Salmos 34:8",
-    "title": "Bondade divina",
-    "reflection": "Antes de começar o dia, reflita sobre bondade divina. Leve essa ideia para suas decisões, palavras e ações."
-  },
-  {
-    "reference": "Mateus 11:28",
-    "title": "Descanso",
-    "reflection": "Antes de começar o dia, reflita sobre descanso. Leve essa ideia para suas decisões, palavras e ações."
-  },
-  {
-    "reference": "1 Pedro 5:7",
-    "title": "Cuidado",
-    "reflection": "Antes de começar o dia, reflita sobre cuidado. Leve essa ideia para suas decisões, palavras e ações."
-  },
-  {
-    "reference": "Isaías 41:10",
-    "title": "Firmeza",
-    "reflection": "Antes de começar o dia, reflita sobre firmeza. Leve essa ideia para suas decisões, palavras e ações."
-  },
-  {
-    "reference": "Salmos 100:4",
-    "title": "Gratidão",
-    "reflection": "Antes de começar o dia, reflita sobre gratidão. Leve essa ideia para suas decisões, palavras e ações."
-  },
-  {
-    "reference": "Tiago 1:19",
-    "title": "Ouvir",
-    "reflection": "Antes de começar o dia, reflita sobre ouvir. Leve essa ideia para suas decisões, palavras e ações."
-  },
-  {
-    "reference": "Provérbios 17:17",
-    "title": "Amigo",
-    "reflection": "Antes de começar o dia, reflita sobre amigo. Leve essa ideia para suas decisões, palavras e ações."
-  },
-  {
-    "reference": "Gálatas 5:22",
-    "title": "Frutos do espírito",
-    "reflection": "Antes de começar o dia, reflita sobre frutos do espírito. Leve essa ideia para suas decisões, palavras e ações."
-  },
-  {
-    "reference": "Romanos 8:28",
-    "title": "Propósito",
-    "reflection": "Antes de começar o dia, reflita sobre propósito. Leve essa ideia para suas decisões, palavras e ações."
-  },
-  {
-    "reference": "Salmos 91:2",
-    "title": "Proteção",
-    "reflection": "Antes de começar o dia, reflita sobre proteção. Leve essa ideia para suas decisões, palavras e ações."
-  },
-  {
-    "reference": "Efésios 6:10",
-    "title": "Força",
-    "reflection": "Antes de começar o dia, reflita sobre força. Leve essa ideia para suas decisões, palavras e ações."
-  },
-  {
-    "reference": "Mateus 5:16",
-    "title": "Exemplo",
-    "reflection": "Antes de começar o dia, reflita sobre exemplo. Leve essa ideia para suas decisões, palavras e ações."
-  },
-  {
-    "reference": "Provérbios 11:25",
-    "title": "Generosidade",
-    "reflection": "Antes de começar o dia, reflita sobre generosidade. Leve essa ideia para suas decisões, palavras e ações."
-  },
-  {
-    "reference": "Filipenses 4:6",
-    "title": "Oração",
-    "reflection": "Antes de começar o dia, reflita sobre oração. Leve essa ideia para suas decisões, palavras e ações."
-  },
-  {
-    "reference": "Salmos 19:14",
-    "title": "Palavras",
-    "reflection": "Antes de começar o dia, reflita sobre palavras. Leve essa ideia para suas decisões, palavras e ações."
-  },
-  {
-    "reference": "1 João 4:7",
-    "title": "Amor",
-    "reflection": "Antes de começar o dia, reflita sobre amor. Leve essa ideia para suas decisões, palavras e ações."
-  },
-  {
-    "reference": "Romanos 5:3",
-    "title": "Paciência",
-    "reflection": "Antes de começar o dia, reflita sobre paciência. Leve essa ideia para suas decisões, palavras e ações."
-  },
-  {
-    "reference": "Tiago 4:10",
-    "title": "Humildade",
-    "reflection": "Antes de começar o dia, reflita sobre humildade. Leve essa ideia para suas decisões, palavras e ações."
-  },
-  {
-    "reference": "Colossenses 3:13",
-    "title": "Perdão",
-    "reflection": "Antes de começar o dia, reflita sobre perdão. Leve essa ideia para suas decisões, palavras e ações."
-  },
-  {
-    "reference": "Provérbios 4:23",
-    "title": "Coração",
-    "reflection": "Antes de começar o dia, reflita sobre coração. Leve essa ideia para suas decisões, palavras e ações."
-  },
-  {
-    "reference": "Salmos 119:105",
-    "title": "Direção",
-    "reflection": "Antes de começar o dia, reflita sobre direção. Leve essa ideia para suas decisões, palavras e ações."
-  },
-  {
-    "reference": "Mateus 7:12",
-    "title": "Respeito",
-    "reflection": "Antes de começar o dia, reflita sobre respeito. Leve essa ideia para suas decisões, palavras e ações."
-  },
-  {
-    "reference": "Hebreus 12:1",
-    "title": "Constância",
-    "reflection": "Antes de começar o dia, reflita sobre constância. Leve essa ideia para suas decisões, palavras e ações."
-  },
-  {
-    "reference": "1 Coríntios 16:14",
-    "title": "Amor nas ações",
-    "reflection": "Antes de começar o dia, reflita sobre amor nas ações. Leve essa ideia para suas decisões, palavras e ações."
-  },
-  {
-    "reference": "Salmos 27:1",
-    "title": "Confiança",
-    "reflection": "Antes de começar o dia, reflita sobre confiança. Leve essa ideia para suas decisões, palavras e ações."
-  },
-  {
-    "reference": "Provérbios 18:10",
-    "title": "Segurança",
-    "reflection": "Antes de começar o dia, reflita sobre segurança. Leve essa ideia para suas decisões, palavras e ações."
-  },
-  {
-    "reference": "João 15:12",
-    "title": "Amor ao próximo",
-    "reflection": "Antes de começar o dia, reflita sobre amor ao próximo. Leve essa ideia para suas decisões, palavras e ações."
-  },
-  {
-    "reference": "Romanos 12:12",
-    "title": "Persistência",
-    "reflection": "Antes de começar o dia, reflita sobre persistência. Leve essa ideia para suas decisões, palavras e ações."
-  },
-  {
-    "reference": "Salmos 30:5",
-    "title": "Recomeço",
-    "reflection": "Antes de começar o dia, reflita sobre recomeço. Leve essa ideia para suas decisões, palavras e ações."
-  },
-  {
-    "reference": "Isaías 43:19",
-    "title": "Novos caminhos",
-    "reflection": "Antes de começar o dia, reflita sobre novos caminhos. Leve essa ideia para suas decisões, palavras e ações."
-  },
-  {
-    "reference": "Provérbios 12:25",
-    "title": "Encorajamento",
-    "reflection": "Antes de começar o dia, reflita sobre encorajamento. Leve essa ideia para suas decisões, palavras e ações."
-  },
-  {
-    "reference": "2 Coríntios 9:7",
-    "title": "Generosidade",
-    "reflection": "Antes de começar o dia, reflita sobre generosidade. Leve essa ideia para suas decisões, palavras e ações."
-  },
-  {
-    "reference": "Tiago 3:17",
-    "title": "Sabedoria pacífica",
-    "reflection": "Antes de começar o dia, reflita sobre sabedoria pacífica. Leve essa ideia para suas decisões, palavras e ações."
-  },
-  {
-    "reference": "Salmos 56:3",
-    "title": "Confiança no medo",
-    "reflection": "Antes de começar o dia, reflita sobre confiança no medo. Leve essa ideia para suas decisões, palavras e ações."
-  },
-  {
-    "reference": "Mateus 22:39",
-    "title": "Cuidado com o outro",
-    "reflection": "Antes de começar o dia, reflita sobre cuidado com o outro. Leve essa ideia para suas decisões, palavras e ações."
-  },
-  {
-    "reference": "1 Pedro 4:8",
-    "title": "Amor e perdão",
-    "reflection": "Antes de começar o dia, reflita sobre amor e perdão. Leve essa ideia para suas decisões, palavras e ações."
-  },
-  {
-    "reference": "Romanos 14:19",
-    "title": "Edificação",
-    "reflection": "Antes de começar o dia, reflita sobre edificação. Leve essa ideia para suas decisões, palavras e ações."
-  },
-  {
-    "reference": "Provérbios 21:5",
-    "title": "Planejamento",
-    "reflection": "Antes de começar o dia, reflita sobre planejamento. Leve essa ideia para suas decisões, palavras e ações."
-  },
-  {
-    "reference": "Salmos 90:12",
-    "title": "Valor do tempo",
-    "reflection": "Antes de começar o dia, reflita sobre valor do tempo. Leve essa ideia para suas decisões, palavras e ações."
-  },
-  {
-    "reference": "João 16:33",
-    "title": "Ânimo",
-    "reflection": "Antes de começar o dia, reflita sobre ânimo. Leve essa ideia para suas decisões, palavras e ações."
-  },
-  {
-    "reference": "Efésios 4:2",
-    "title": "Paciência e humildade",
-    "reflection": "Antes de começar o dia, reflita sobre paciência e humildade. Leve essa ideia para suas decisões, palavras e ações."
-  },
-  {
-    "reference": "Lamentações 3:23",
-    "title": "Renovação",
-    "reflection": "Antes de começar o dia, reflita sobre renovação. Leve essa ideia para suas decisões, palavras e ações."
-  },
-  {
-    "reference": "Deuteronômio 31:8",
-    "title": "Presença de Deus",
-    "reflection": "Antes de começar o dia, reflita sobre presença de deus. Leve essa ideia para suas decisões, palavras e ações."
-  },
-  {
-    "reference": "Provérbios 16:3",
-    "title": "Planos e dedicação",
-    "reflection": "Dentro e fora do campo, procure viver planos e dedicação com humildade. O bem que fazemos também fortalece nosso grupo."
-  },
-  {
-    "reference": "Salmos 133:1",
-    "title": "União",
-    "reflection": "Dentro e fora do campo, procure viver união com humildade. O bem que fazemos também fortalece nosso grupo."
-  },
-  {
-    "reference": "Filipenses 4:13",
-    "title": "Perseverança",
-    "reflection": "Dentro e fora do campo, procure viver perseverança com humildade. O bem que fazemos também fortalece nosso grupo."
-  },
-  {
-    "reference": "Gálatas 6:9",
-    "title": "Fazer o bem",
-    "reflection": "Dentro e fora do campo, procure viver fazer o bem com humildade. O bem que fazemos também fortalece nosso grupo."
-  },
-  {
-    "reference": "Provérbios 27:17",
-    "title": "Amizade",
-    "reflection": "Dentro e fora do campo, procure viver amizade com humildade. O bem que fazemos também fortalece nosso grupo."
-  },
-  {
-    "reference": "Colossenses 3:23",
-    "title": "Dedicação",
-    "reflection": "Dentro e fora do campo, procure viver dedicação com humildade. O bem que fazemos também fortalece nosso grupo."
-  },
-  {
-    "reference": "Josué 1:9",
-    "title": "Coragem",
-    "reflection": "Dentro e fora do campo, procure viver coragem com humildade. O bem que fazemos também fortalece nosso grupo."
-  },
-  {
-    "reference": "Salmos 23:1",
-    "title": "Confiança",
-    "reflection": "Dentro e fora do campo, procure viver confiança com humildade. O bem que fazemos também fortalece nosso grupo."
-  },
-  {
-    "reference": "Isaías 40:31",
-    "title": "Esperança",
-    "reflection": "Dentro e fora do campo, procure viver esperança com humildade. O bem que fazemos também fortalece nosso grupo."
-  },
-  {
-    "reference": "Mateus 5:9",
-    "title": "Paz",
-    "reflection": "Dentro e fora do campo, procure viver paz com humildade. O bem que fazemos também fortalece nosso grupo."
-  },
-  {
-    "reference": "Romanos 12:10",
-    "title": "Respeito",
-    "reflection": "Dentro e fora do campo, procure viver respeito com humildade. O bem que fazemos também fortalece nosso grupo."
-  },
-  {
-    "reference": "1 Coríntios 13:4",
-    "title": "Paciência",
-    "reflection": "Dentro e fora do campo, procure viver paciência com humildade. O bem que fazemos também fortalece nosso grupo."
-  },
-  {
-    "reference": "Efésios 4:32",
-    "title": "Bondade",
-    "reflection": "Dentro e fora do campo, procure viver bondade com humildade. O bem que fazemos também fortalece nosso grupo."
-  },
-  {
-    "reference": "Tiago 1:5",
-    "title": "Sabedoria",
-    "reflection": "Dentro e fora do campo, procure viver sabedoria com humildade. O bem que fazemos também fortalece nosso grupo."
-  },
-  {
-    "reference": "Salmos 46:1",
-    "title": "Refúgio",
-    "reflection": "Dentro e fora do campo, procure viver refúgio com humildade. O bem que fazemos também fortalece nosso grupo."
-  },
-  {
-    "reference": "Provérbios 3:5",
-    "title": "Confiança",
-    "reflection": "Dentro e fora do campo, procure viver confiança com humildade. O bem que fazemos também fortalece nosso grupo."
-  },
-  {
-    "reference": "Mateus 6:34",
-    "title": "Presente",
-    "reflection": "Dentro e fora do campo, procure viver presente com humildade. O bem que fazemos também fortalece nosso grupo."
-  },
-  {
-    "reference": "Romanos 15:13",
-    "title": "Esperança",
-    "reflection": "Dentro e fora do campo, procure viver esperança com humildade. O bem que fazemos também fortalece nosso grupo."
-  },
-  {
-    "reference": "1 Tessalonicenses 5:18",
-    "title": "Gratidão",
-    "reflection": "Dentro e fora do campo, procure viver gratidão com humildade. O bem que fazemos também fortalece nosso grupo."
-  },
-  {
-    "reference": "Miquéias 6:8",
-    "title": "Justiça",
-    "reflection": "Dentro e fora do campo, procure viver justiça com humildade. O bem que fazemos também fortalece nosso grupo."
-  },
-  {
-    "reference": "Salmos 121:2",
-    "title": "Auxílio",
-    "reflection": "Dentro e fora do campo, procure viver auxílio com humildade. O bem que fazemos também fortalece nosso grupo."
-  },
-  {
-    "reference": "João 14:27",
-    "title": "Paz interior",
-    "reflection": "Dentro e fora do campo, procure viver paz interior com humildade. O bem que fazemos também fortalece nosso grupo."
-  },
-  {
-    "reference": "2 Timóteo 1:7",
-    "title": "Coragem",
-    "reflection": "Dentro e fora do campo, procure viver coragem com humildade. O bem que fazemos também fortalece nosso grupo."
-  },
-  {
-    "reference": "Provérbios 15:1",
-    "title": "Gentileza",
-    "reflection": "Dentro e fora do campo, procure viver gentileza com humildade. O bem que fazemos também fortalece nosso grupo."
-  },
-  {
-    "reference": "Hebreus 10:24",
-    "title": "Encorajamento",
-    "reflection": "Dentro e fora do campo, procure viver encorajamento com humildade. O bem que fazemos também fortalece nosso grupo."
-  },
-  {
-    "reference": "Salmos 37:5",
-    "title": "Entrega",
-    "reflection": "Dentro e fora do campo, procure viver entrega com humildade. O bem que fazemos também fortalece nosso grupo."
-  },
-  {
-    "reference": "Lucas 6:31",
-    "title": "Empatia",
-    "reflection": "Dentro e fora do campo, procure viver empatia com humildade. O bem que fazemos também fortalece nosso grupo."
-  },
-  {
-    "reference": "Romanos 12:18",
-    "title": "Convivência",
-    "reflection": "Dentro e fora do campo, procure viver convivência com humildade. O bem que fazemos também fortalece nosso grupo."
-  },
-  {
-    "reference": "Filipenses 2:3",
-    "title": "Humildade",
-    "reflection": "Dentro e fora do campo, procure viver humildade com humildade. O bem que fazemos também fortalece nosso grupo."
-  },
-  {
-    "reference": "Eclesiastes 3:1",
-    "title": "Tempo",
-    "reflection": "Dentro e fora do campo, procure viver tempo com humildade. O bem que fazemos também fortalece nosso grupo."
-  },
-  {
-    "reference": "Salmos 34:8",
-    "title": "Bondade divina",
-    "reflection": "Dentro e fora do campo, procure viver bondade divina com humildade. O bem que fazemos também fortalece nosso grupo."
-  },
-  {
-    "reference": "Mateus 11:28",
-    "title": "Descanso",
-    "reflection": "Dentro e fora do campo, procure viver descanso com humildade. O bem que fazemos também fortalece nosso grupo."
-  },
-  {
-    "reference": "1 Pedro 5:7",
-    "title": "Cuidado",
-    "reflection": "Dentro e fora do campo, procure viver cuidado com humildade. O bem que fazemos também fortalece nosso grupo."
-  },
-  {
-    "reference": "Isaías 41:10",
-    "title": "Firmeza",
-    "reflection": "Dentro e fora do campo, procure viver firmeza com humildade. O bem que fazemos também fortalece nosso grupo."
-  },
-  {
-    "reference": "Salmos 100:4",
-    "title": "Gratidão",
-    "reflection": "Dentro e fora do campo, procure viver gratidão com humildade. O bem que fazemos também fortalece nosso grupo."
-  },
-  {
-    "reference": "Tiago 1:19",
-    "title": "Ouvir",
-    "reflection": "Dentro e fora do campo, procure viver ouvir com humildade. O bem que fazemos também fortalece nosso grupo."
-  },
-  {
-    "reference": "Provérbios 17:17",
-    "title": "Amigo",
-    "reflection": "Dentro e fora do campo, procure viver amigo com humildade. O bem que fazemos também fortalece nosso grupo."
-  },
-  {
-    "reference": "Gálatas 5:22",
-    "title": "Frutos do espírito",
-    "reflection": "Dentro e fora do campo, procure viver frutos do espírito com humildade. O bem que fazemos também fortalece nosso grupo."
-  },
-  {
-    "reference": "Romanos 8:28",
-    "title": "Propósito",
-    "reflection": "Dentro e fora do campo, procure viver propósito com humildade. O bem que fazemos também fortalece nosso grupo."
-  },
-  {
-    "reference": "Salmos 91:2",
-    "title": "Proteção",
-    "reflection": "Dentro e fora do campo, procure viver proteção com humildade. O bem que fazemos também fortalece nosso grupo."
-  },
-  {
-    "reference": "Efésios 6:10",
-    "title": "Força",
-    "reflection": "Dentro e fora do campo, procure viver força com humildade. O bem que fazemos também fortalece nosso grupo."
-  },
-  {
-    "reference": "Mateus 5:16",
-    "title": "Exemplo",
-    "reflection": "Dentro e fora do campo, procure viver exemplo com humildade. O bem que fazemos também fortalece nosso grupo."
-  },
-  {
-    "reference": "Provérbios 11:25",
-    "title": "Generosidade",
-    "reflection": "Dentro e fora do campo, procure viver generosidade com humildade. O bem que fazemos também fortalece nosso grupo."
-  },
-  {
-    "reference": "Filipenses 4:6",
-    "title": "Oração",
-    "reflection": "Dentro e fora do campo, procure viver oração com humildade. O bem que fazemos também fortalece nosso grupo."
-  },
-  {
-    "reference": "Salmos 19:14",
-    "title": "Palavras",
-    "reflection": "Dentro e fora do campo, procure viver palavras com humildade. O bem que fazemos também fortalece nosso grupo."
-  },
-  {
-    "reference": "1 João 4:7",
-    "title": "Amor",
-    "reflection": "Dentro e fora do campo, procure viver amor com humildade. O bem que fazemos também fortalece nosso grupo."
-  },
-  {
-    "reference": "Romanos 5:3",
-    "title": "Paciência",
-    "reflection": "Dentro e fora do campo, procure viver paciência com humildade. O bem que fazemos também fortalece nosso grupo."
-  },
-  {
-    "reference": "Tiago 4:10",
-    "title": "Humildade",
-    "reflection": "Dentro e fora do campo, procure viver humildade com humildade. O bem que fazemos também fortalece nosso grupo."
-  },
-  {
-    "reference": "Colossenses 3:13",
-    "title": "Perdão",
-    "reflection": "Dentro e fora do campo, procure viver perdão com humildade. O bem que fazemos também fortalece nosso grupo."
-  },
-  {
-    "reference": "Provérbios 4:23",
-    "title": "Coração",
-    "reflection": "Dentro e fora do campo, procure viver coração com humildade. O bem que fazemos também fortalece nosso grupo."
-  },
-  {
-    "reference": "Salmos 119:105",
-    "title": "Direção",
-    "reflection": "Dentro e fora do campo, procure viver direção com humildade. O bem que fazemos também fortalece nosso grupo."
-  },
-  {
-    "reference": "Mateus 7:12",
-    "title": "Respeito",
-    "reflection": "Dentro e fora do campo, procure viver respeito com humildade. O bem que fazemos também fortalece nosso grupo."
-  },
-  {
-    "reference": "Hebreus 12:1",
-    "title": "Constância",
-    "reflection": "Dentro e fora do campo, procure viver constância com humildade. O bem que fazemos também fortalece nosso grupo."
-  },
-  {
-    "reference": "1 Coríntios 16:14",
-    "title": "Amor nas ações",
-    "reflection": "Dentro e fora do campo, procure viver amor nas ações com humildade. O bem que fazemos também fortalece nosso grupo."
-  },
-  {
-    "reference": "Salmos 27:1",
-    "title": "Confiança",
-    "reflection": "Dentro e fora do campo, procure viver confiança com humildade. O bem que fazemos também fortalece nosso grupo."
-  },
-  {
-    "reference": "Provérbios 18:10",
-    "title": "Segurança",
-    "reflection": "Dentro e fora do campo, procure viver segurança com humildade. O bem que fazemos também fortalece nosso grupo."
-  },
-  {
-    "reference": "João 15:12",
-    "title": "Amor ao próximo",
-    "reflection": "Dentro e fora do campo, procure viver amor ao próximo com humildade. O bem que fazemos também fortalece nosso grupo."
-  },
-  {
-    "reference": "Romanos 12:12",
-    "title": "Persistência",
-    "reflection": "Dentro e fora do campo, procure viver persistência com humildade. O bem que fazemos também fortalece nosso grupo."
-  },
-  {
-    "reference": "Salmos 30:5",
-    "title": "Recomeço",
-    "reflection": "Dentro e fora do campo, procure viver recomeço com humildade. O bem que fazemos também fortalece nosso grupo."
-  },
-  {
-    "reference": "Isaías 43:19",
-    "title": "Novos caminhos",
-    "reflection": "Dentro e fora do campo, procure viver novos caminhos com humildade. O bem que fazemos também fortalece nosso grupo."
-  },
-  {
-    "reference": "Provérbios 12:25",
-    "title": "Encorajamento",
-    "reflection": "Dentro e fora do campo, procure viver encorajamento com humildade. O bem que fazemos também fortalece nosso grupo."
-  },
-  {
-    "reference": "2 Coríntios 9:7",
-    "title": "Generosidade",
-    "reflection": "Dentro e fora do campo, procure viver generosidade com humildade. O bem que fazemos também fortalece nosso grupo."
-  },
-  {
-    "reference": "Tiago 3:17",
-    "title": "Sabedoria pacífica",
-    "reflection": "Dentro e fora do campo, procure viver sabedoria pacífica com humildade. O bem que fazemos também fortalece nosso grupo."
-  },
-  {
-    "reference": "Salmos 56:3",
-    "title": "Confiança no medo",
-    "reflection": "Dentro e fora do campo, procure viver confiança no medo com humildade. O bem que fazemos também fortalece nosso grupo."
-  },
-  {
-    "reference": "Mateus 22:39",
-    "title": "Cuidado com o outro",
-    "reflection": "Dentro e fora do campo, procure viver cuidado com o outro com humildade. O bem que fazemos também fortalece nosso grupo."
-  },
-  {
-    "reference": "1 Pedro 4:8",
-    "title": "Amor e perdão",
-    "reflection": "Dentro e fora do campo, procure viver amor e perdão com humildade. O bem que fazemos também fortalece nosso grupo."
-  },
-  {
-    "reference": "Romanos 14:19",
-    "title": "Edificação",
-    "reflection": "Dentro e fora do campo, procure viver edificação com humildade. O bem que fazemos também fortalece nosso grupo."
-  },
-  {
-    "reference": "Provérbios 21:5",
-    "title": "Planejamento",
-    "reflection": "Dentro e fora do campo, procure viver planejamento com humildade. O bem que fazemos também fortalece nosso grupo."
-  },
-  {
-    "reference": "Salmos 90:12",
-    "title": "Valor do tempo",
-    "reflection": "Dentro e fora do campo, procure viver valor do tempo com humildade. O bem que fazemos também fortalece nosso grupo."
-  },
-  {
-    "reference": "João 16:33",
-    "title": "Ânimo",
-    "reflection": "Dentro e fora do campo, procure viver ânimo com humildade. O bem que fazemos também fortalece nosso grupo."
-  },
-  {
-    "reference": "Efésios 4:2",
-    "title": "Paciência e humildade",
-    "reflection": "Dentro e fora do campo, procure viver paciência e humildade com humildade. O bem que fazemos também fortalece nosso grupo."
-  },
-  {
-    "reference": "Lamentações 3:23",
-    "title": "Renovação",
-    "reflection": "Dentro e fora do campo, procure viver renovação com humildade. O bem que fazemos também fortalece nosso grupo."
-  },
-  {
-    "reference": "Deuteronômio 31:8",
-    "title": "Presença de Deus",
-    "reflection": "Dentro e fora do campo, procure viver presença de deus com humildade. O bem que fazemos também fortalece nosso grupo."
-  }
+export const annualMessages: DailyMessage[] = 
+  {"reference":"Provérbios 16:3","title":"Planos e dedicação","reflection":"Entregue seus planos a Deus e faça bem a sua parte. Bons resultados começam com escolhas responsáveis."},
+  {"reference":"Salmos 133:1","title":"União","reflection":"União não significa pensar igual. É respeitar as diferenças e permanecer junto quando alguém precisa."},
+  {"reference":"Filipenses 4:13","title":"Perseverança","reflection":"Nem todo avanço é rápido. Continue com fé e coragem, mesmo quando o caminho parecer difícil."},
+  {"reference":"Gálatas 6:9","title":"Fazer o bem","reflection":"Faça o bem sem esperar reconhecimento. A bondade mais verdadeira começa nas pequenas ações."},
+  {"reference":"Provérbios 27:17","title":"Amizade","reflection":"Amigos de verdade também ajudam a crescer. Seja alguém que encoraja e corrige com carinho."},
+  {"reference":"Colossenses 3:23","title":"Dedicação","reflection":"Dedicação vale nos grandes desafios e nas tarefas simples. Faça hoje o que estiver ao seu alcance."},
+  {"reference":"Josué 1:9","title":"Coragem","reflection":"Coragem não é ausência de medo. É continuar confiando em Deus apesar dele."},
+  {"reference":"Salmos 23:1","title":"Confiança","reflection":"Nem sempre sabemos o caminho inteiro. Confie no cuidado de Deus a cada novo passo."},
+  {"reference":"Isaías 40:31","title":"Esperança","reflection":"O cansaço não define a sua história. Renove as forças e permita que a esperança volte."},
+  {"reference":"Mateus 5:9","title":"Paz","reflection":"Escolha ser alguém que promove a paz, mesmo quando seria mais fácil prolongar o conflito."},
+  {"reference":"Romanos 12:10","title":"Respeito","reflection":"Respeito é tratar as pessoas com dignidade, inclusive quando elas discordam de você."},
+  {"reference":"1 Coríntios 13:4","title":"Paciência","reflection":"Há força em esperar e ouvir antes de responder. A paciência protege os relacionamentos."},
+  {"reference":"Efésios 4:32","title":"Bondade","reflection":"Um gesto simples pode iluminar o dia de alguém. Pratique a bondade onde estiver."},
+  {"reference":"Tiago 1:5","title":"Sabedoria","reflection":"Antes de decidir, reconheça o que ainda precisa aprender. Peça sabedoria a Deus."},
+  {"reference":"Salmos 46:1","title":"Refúgio","reflection":"Na hora da aflição, lembre-se de que você não precisa carregar tudo sozinho."},
+  {"reference":"Provérbios 3:5","title":"Confiança","reflection":"Mesmo sem compreender cada detalhe, podemos seguir confiando na direção de Deus."},
+  {"reference":"Mateus 6:34","title":"Presente","reflection":"Não deixe a preocupação com amanhã impedir o cuidado com o dia de hoje."},
+  {"reference":"Romanos 15:13","title":"Esperança","reflection":"A esperança permanece mesmo quando nossos planos mudam. Deus continua presente."},
+  {"reference":"1 Tessalonicenses 5:18","title":"Gratidão","reflection":"Reconheça as bênçãos pequenas. A gratidão transforma a maneira de enxergar a vida."},
+  {"reference":"Miquéias 6:8","title":"Justiça","reflection":"Justiça, misericórdia e humildade precisam aparecer nas atitudes, não apenas nas palavras."},
+  {"reference":"Salmos 121:2","title":"Auxílio","reflection":"Pedir ajuda não é sinal de fraqueza. Permita que Deus e as pessoas certas cuidem de você."},
+  {"reference":"João 14:27","title":"Paz interior","reflection":"A verdadeira paz ajuda a atravessar as dificuldades sem perder o coração."},
+  {"reference":"2 Timóteo 1:7","title":"Coragem","reflection":"Enfrente os desafios com coragem e equilíbrio. O medo não precisa decidir por você."},
+  {"reference":"Provérbios 15:1","title":"Gentileza","reflection":"Uma resposta gentil pode impedir uma discussão. Escolha palavras que aproximam."},
+  {"reference":"Hebreus 10:24","title":"Encorajamento","reflection":"Procure alguém para encorajar hoje. Uma palavra sincera pode mudar um dia difícil."},
+  {"reference":"Salmos 37:5","title":"Entrega","reflection":"Entregue suas preocupações a Deus e siga fazendo sua parte com responsabilidade."},
+  {"reference":"Lucas 6:31","title":"Empatia","reflection":"Antes de julgar, tente compreender a realidade do outro. A empatia constrói pontes."},
+  {"reference":"Romanos 12:18","title":"Convivência","reflection":"Nem toda diferença precisa virar conflito. Busque a paz que depende de você."},
+  {"reference":"Filipenses 2:3","title":"Humildade","reflection":"Reconhecer o valor do outro não diminui o seu. A humildade fortalece os laços."},
+  {"reference":"Eclesiastes 3:1","title":"Tempo","reflection":"Cada processo tem seu tempo. Não se compare com o ritmo das outras pessoas."},
+  {"reference":"Salmos 34:8","title":"Bondade divina","reflection":"Perceba a bondade de Deus nas coisas comuns. Nem toda bênção chega fazendo barulho."},
+  {"reference":"Mateus 11:28","title":"Descanso","reflection":"Descansar também faz parte do caminho. Reponha as forças sem culpa."},
+  {"reference":"1 Pedro 5:7","title":"Cuidado","reflection":"Fale com Deus sobre as preocupações que ninguém mais consegue ver."},
+  {"reference":"Isaías 41:10","title":"Firmeza","reflection":"Mesmo em dias inseguros, você pode dar o próximo passo com firmeza."},
+  {"reference":"Salmos 100:4","title":"Gratidão","reflection":"Comece agradecendo pela chance de tentar de novo. Há valor em cada recomeço."},
+  {"reference":"Tiago 1:19","title":"Ouvir","reflection":"Ouça primeiro e responda depois. A atenção é uma forma importante de amor."},
+  {"reference":"Provérbios 17:17","title":"Amigo","reflection":"Amizade se mostra sobretudo quando as coisas não vão bem. Esteja presente."},
+  {"reference":"Gálatas 5:22","title":"Frutos do espírito","reflection":"Que sua fé apareça em amor, alegria, paciência e domínio próprio."},
+  {"reference":"Romanos 8:28","title":"Propósito","reflection":"Nem todos os acontecimentos fazem sentido de imediato. Continue buscando propósito."},
+  {"reference":"Salmos 91:2","title":"Proteção","reflection":"O cuidado de Deus não depende da ausência de problemas. Confie nele hoje."},
+  {"reference":"Efésios 6:10","title":"Força","reflection":"Fortaleça-se na fé para os desafios que exigem perseverança e sabedoria."},
+  {"reference":"Mateus 5:16","title":"Exemplo","reflection":"Seu exemplo ensina até quando você não fala. Faça o bem de forma sincera."},
+  {"reference":"Provérbios 11:25","title":"Generosidade","reflection":"Generosidade também é oferecer tempo, atenção e ajuda, mesmo sem receber nada de volta."},
+  {"reference":"Filipenses 4:6","title":"Oração","reflection":"Antes que a ansiedade tome espaço, apresente suas preocupações em oração."},
+  {"reference":"Salmos 19:14","title":"Palavras","reflection":"Palavras podem ferir ou curar. Use as suas com verdade e bondade."},
+  {"reference":"1 João 4:7","title":"Amor","reflection":"O amor aparece no cuidado prático por quem está ao seu lado."},
+  {"reference":"Romanos 5:3","title":"Paciência","reflection":"Aprender a esperar pode amadurecer seu coração. Não desista por causa da demora."},
+  {"reference":"Tiago 4:10","title":"Humildade","reflection":"Humildade é admitir limites e continuar disposto a aprender."},
+  {"reference":"Colossenses 3:13","title":"Perdão","reflection":"Perdoar não muda o passado, mas pode impedir que a mágoa governe o futuro."},
+  {"reference":"Provérbios 4:23","title":"Coração","reflection":"Cuide dos pensamentos que alimenta. O coração também precisa de atenção."},
+  {"reference":"Salmos 119:105","title":"Direção","reflection":"Busque direção na Palavra antes de agir por impulso."},
+  {"reference":"Mateus 7:12","title":"Respeito","reflection":"Comece oferecendo o mesmo respeito que espera receber."},
+  {"reference":"Hebreus 12:1","title":"Constância","reflection":"A constância vence muitos obstáculos que o entusiasmo sozinho não supera."},
+  {"reference":"1 Coríntios 16:14","title":"Amor nas ações","reflection":"Faça cada tarefa com amor. Isso muda a forma como você trata as pessoas."},
+  {"reference":"Salmos 27:1","title":"Confiança","reflection":"Quando o medo surgir, lembre-se de que Deus pode iluminar o caminho."},
+  {"reference":"Provérbios 18:10","title":"Segurança","reflection":"Nem tudo está sob seu controle. Descanse na segurança que vem de Deus."},
+  {"reference":"João 15:12","title":"Amor ao próximo","reflection":"Olhe ao redor: alguém pode precisar de sua presença mais do que de um conselho."},
+  {"reference":"Romanos 12:12","title":"Persistência","reflection":"Persevere naquilo que é bom, mesmo quando os resultados demorarem."},
+  {"reference":"Salmos 30:5","title":"Recomeço","reflection":"Uma noite difícil não define o amanhã. Há espaço para novos começos."},
+  {"reference":"Isaías 43:19","title":"Novos caminhos","reflection":"Deus pode abrir possibilidades onde hoje você enxerga apenas obstáculos."},
+  {"reference":"Provérbios 12:25","title":"Encorajamento","reflection":"Seja a voz que encoraja, não a que aumenta o peso de quem sofre."},
+  {"reference":"2 Coríntios 9:7","title":"Generosidade","reflection":"Compartilhe com alegria o que você pode oferecer. A generosidade contagia."},
+  {"reference":"Tiago 3:17","title":"Sabedoria pacífica","reflection":"A sabedoria se revela pela paz e pela gentileza nas escolhas."},
+  {"reference":"Salmos 56:3","title":"Confiança no medo","reflection":"Você pode sentir medo e ainda assim confiar. Dê um passo de cada vez."},
+  {"reference":"Mateus 22:39","title":"Cuidado com o outro","reflection":"O amor ao próximo começa nas necessidades das pessoas perto de você."},
+  {"reference":"1 Pedro 4:8","title":"Amor e perdão","reflection":"Escolha a reconciliação quando for possível. O amor não precisa guardar rancor."},
+  {"reference":"Romanos 14:19","title":"Edificação","reflection":"Faça o que fortalece o grupo, em vez de insistir apenas em ter razão."},
+  {"reference":"Provérbios 21:5","title":"Planejamento","reflection":"Planeje com cuidado e aja com disciplina. Metas exigem passos concretos."},
+  {"reference":"Salmos 90:12","title":"Valor do tempo","reflection":"Use seu tempo no que constrói histórias e relacionamentos que valem a pena."},
+  {"reference":"João 16:33","title":"Ânimo","reflection":"Mesmo diante das dificuldades, mantenha o ânimo e a esperança."},
+  {"reference":"Efésios 4:2","title":"Paciência e humildade","reflection":"Conviver bem pede paciência para ouvir e humildade para ceder."},
+  {"reference":"Lamentações 3:23","title":"Renovação","reflection":"Cada manhã é uma oportunidade de renovação. Não viva preso ao erro de ontem."},
+  {"reference":"Deuteronômio 31:8","title":"Presença de Deus","reflection":"Você não precisa percorrer o caminho sozinho. Confie na presença de Deus."},
+  {"reference":"Provérbios 16:3","title":"Planos e dedicação","reflection":"Hoje, experimente colocar isto em prática: Entregue seus planos a Deus e faça bem a sua parte. Bons resultados começam com escolhas responsáveis. Uma atitude assim pode transformar seu dia."},
+  {"reference":"Salmos 133:1","title":"União","reflection":"Hoje, experimente colocar isto em prática: União não significa pensar igual. É respeitar as diferenças e permanecer junto quando alguém precisa. Uma atitude assim pode transformar seu dia."},
+  {"reference":"Filipenses 4:13","title":"Perseverança","reflection":"Hoje, experimente colocar isto em prática: Nem todo avanço é rápido. Continue com fé e coragem, mesmo quando o caminho parecer difícil. Uma atitude assim pode transformar seu dia."},
+  {"reference":"Gálatas 6:9","title":"Fazer o bem","reflection":"Hoje, experimente colocar isto em prática: Faça o bem sem esperar reconhecimento. A bondade mais verdadeira começa nas pequenas ações. Uma atitude assim pode transformar seu dia."},
+  {"reference":"Provérbios 27:17","title":"Amizade","reflection":"Hoje, experimente colocar isto em prática: Amigos de verdade também ajudam a crescer. Seja alguém que encoraja e corrige com carinho. Uma atitude assim pode transformar seu dia."},
+  {"reference":"Colossenses 3:23","title":"Dedicação","reflection":"Hoje, experimente colocar isto em prática: Dedicação vale nos grandes desafios e nas tarefas simples. Faça hoje o que estiver ao seu alcance. Uma atitude assim pode transformar seu dia."},
+  {"reference":"Josué 1:9","title":"Coragem","reflection":"Hoje, experimente colocar isto em prática: Coragem não é ausência de medo. É continuar confiando em Deus apesar dele. Uma atitude assim pode transformar seu dia."},
+  {"reference":"Salmos 23:1","title":"Confiança","reflection":"Hoje, experimente colocar isto em prática: Nem sempre sabemos o caminho inteiro. Confie no cuidado de Deus a cada novo passo. Uma atitude assim pode transformar seu dia."},
+  {"reference":"Isaías 40:31","title":"Esperança","reflection":"Hoje, experimente colocar isto em prática: O cansaço não define a sua história. Renove as forças e permita que a esperança volte. Uma atitude assim pode transformar seu dia."},
+  {"reference":"Mateus 5:9","title":"Paz","reflection":"Hoje, experimente colocar isto em prática: Escolha ser alguém que promove a paz, mesmo quando seria mais fácil prolongar o conflito. Uma atitude assim pode transformar seu dia."},
+  {"reference":"Romanos 12:10","title":"Respeito","reflection":"Hoje, experimente colocar isto em prática: Respeito é tratar as pessoas com dignidade, inclusive quando elas discordam de você. Uma atitude assim pode transformar seu dia."},
+  {"reference":"1 Coríntios 13:4","title":"Paciência","reflection":"Hoje, experimente colocar isto em prática: Há força em esperar e ouvir antes de responder. A paciência protege os relacionamentos. Uma atitude assim pode transformar seu dia."},
+  {"reference":"Efésios 4:32","title":"Bondade","reflection":"Hoje, experimente colocar isto em prática: Um gesto simples pode iluminar o dia de alguém. Pratique a bondade onde estiver. Uma atitude assim pode transformar seu dia."},
+  {"reference":"Tiago 1:5","title":"Sabedoria","reflection":"Hoje, experimente colocar isto em prática: Antes de decidir, reconheça o que ainda precisa aprender. Peça sabedoria a Deus. Uma atitude assim pode transformar seu dia."},
+  {"reference":"Salmos 46:1","title":"Refúgio","reflection":"Hoje, experimente colocar isto em prática: Na hora da aflição, lembre-se de que você não precisa carregar tudo sozinho. Uma atitude assim pode transformar seu dia."},
+  {"reference":"Provérbios 3:5","title":"Confiança","reflection":"Hoje, experimente colocar isto em prática: Mesmo sem compreender cada detalhe, podemos seguir confiando na direção de Deus. Uma atitude assim pode transformar seu dia."},
+  {"reference":"Mateus 6:34","title":"Presente","reflection":"Hoje, experimente colocar isto em prática: Não deixe a preocupação com amanhã impedir o cuidado com o dia de hoje. Uma atitude assim pode transformar seu dia."},
+  {"reference":"Romanos 15:13","title":"Esperança","reflection":"Hoje, experimente colocar isto em prática: A esperança permanece mesmo quando nossos planos mudam. Deus continua presente. Uma atitude assim pode transformar seu dia."},
+  {"reference":"1 Tessalonicenses 5:18","title":"Gratidão","reflection":"Hoje, experimente colocar isto em prática: Reconheça as bênçãos pequenas. A gratidão transforma a maneira de enxergar a vida. Uma atitude assim pode transformar seu dia."},
+  {"reference":"Miquéias 6:8","title":"Justiça","reflection":"Hoje, experimente colocar isto em prática: Justiça, misericórdia e humildade precisam aparecer nas atitudes, não apenas nas palavras. Uma atitude assim pode transformar seu dia."},
+  {"reference":"Salmos 121:2","title":"Auxílio","reflection":"Hoje, experimente colocar isto em prática: Pedir ajuda não é sinal de fraqueza. Permita que Deus e as pessoas certas cuidem de você. Uma atitude assim pode transformar seu dia."},
+  {"reference":"João 14:27","title":"Paz interior","reflection":"Hoje, experimente colocar isto em prática: A verdadeira paz ajuda a atravessar as dificuldades sem perder o coração. Uma atitude assim pode transformar seu dia."},
+  {"reference":"2 Timóteo 1:7","title":"Coragem","reflection":"Hoje, experimente colocar isto em prática: Enfrente os desafios com coragem e equilíbrio. O medo não precisa decidir por você. Uma atitude assim pode transformar seu dia."},
+  {"reference":"Provérbios 15:1","title":"Gentileza","reflection":"Hoje, experimente colocar isto em prática: Uma resposta gentil pode impedir uma discussão. Escolha palavras que aproximam. Uma atitude assim pode transformar seu dia."},
+  {"reference":"Hebreus 10:24","title":"Encorajamento","reflection":"Hoje, experimente colocar isto em prática: Procure alguém para encorajar hoje. Uma palavra sincera pode mudar um dia difícil. Uma atitude assim pode transformar seu dia."},
+  {"reference":"Salmos 37:5","title":"Entrega","reflection":"Hoje, experimente colocar isto em prática: Entregue suas preocupações a Deus e siga fazendo sua parte com responsabilidade. Uma atitude assim pode transformar seu dia."},
+  {"reference":"Lucas 6:31","title":"Empatia","reflection":"Hoje, experimente colocar isto em prática: Antes de julgar, tente compreender a realidade do outro. A empatia constrói pontes. Uma atitude assim pode transformar seu dia."},
+  {"reference":"Romanos 12:18","title":"Convivência","reflection":"Hoje, experimente colocar isto em prática: Nem toda diferença precisa virar conflito. Busque a paz que depende de você. Uma atitude assim pode transformar seu dia."},
+  {"reference":"Filipenses 2:3","title":"Humildade","reflection":"Hoje, experimente colocar isto em prática: Reconhecer o valor do outro não diminui o seu. A humildade fortalece os laços. Uma atitude assim pode transformar seu dia."},
+  {"reference":"Eclesiastes 3:1","title":"Tempo","reflection":"Hoje, experimente colocar isto em prática: Cada processo tem seu tempo. Não se compare com o ritmo das outras pessoas. Uma atitude assim pode transformar seu dia."},
+  {"reference":"Salmos 34:8","title":"Bondade divina","reflection":"Hoje, experimente colocar isto em prática: Perceba a bondade de Deus nas coisas comuns. Nem toda bênção chega fazendo barulho. Uma atitude assim pode transformar seu dia."},
+  {"reference":"Mateus 11:28","title":"Descanso","reflection":"Hoje, experimente colocar isto em prática: Descansar também faz parte do caminho. Reponha as forças sem culpa. Uma atitude assim pode transformar seu dia."},
+  {"reference":"1 Pedro 5:7","title":"Cuidado","reflection":"Hoje, experimente colocar isto em prática: Fale com Deus sobre as preocupações que ninguém mais consegue ver. Uma atitude assim pode transformar seu dia."},
+  {"reference":"Isaías 41:10","title":"Firmeza","reflection":"Hoje, experimente colocar isto em prática: Mesmo em dias inseguros, você pode dar o próximo passo com firmeza. Uma atitude assim pode transformar seu dia."},
+  {"reference":"Salmos 100:4","title":"Gratidão","reflection":"Hoje, experimente colocar isto em prática: Comece agradecendo pela chance de tentar de novo. Há valor em cada recomeço. Uma atitude assim pode transformar seu dia."},
+  {"reference":"Tiago 1:19","title":"Ouvir","reflection":"Hoje, experimente colocar isto em prática: Ouça primeiro e responda depois. A atenção é uma forma importante de amor. Uma atitude assim pode transformar seu dia."},
+  {"reference":"Provérbios 17:17","title":"Amigo","reflection":"Hoje, experimente colocar isto em prática: Amizade se mostra sobretudo quando as coisas não vão bem. Esteja presente. Uma atitude assim pode transformar seu dia."},
+  {"reference":"Gálatas 5:22","title":"Frutos do espírito","reflection":"Hoje, experimente colocar isto em prática: Que sua fé apareça em amor, alegria, paciência e domínio próprio. Uma atitude assim pode transformar seu dia."},
+  {"reference":"Romanos 8:28","title":"Propósito","reflection":"Hoje, experimente colocar isto em prática: Nem todos os acontecimentos fazem sentido de imediato. Continue buscando propósito. Uma atitude assim pode transformar seu dia."},
+  {"reference":"Salmos 91:2","title":"Proteção","reflection":"Hoje, experimente colocar isto em prática: O cuidado de Deus não depende da ausência de problemas. Confie nele hoje. Uma atitude assim pode transformar seu dia."},
+  {"reference":"Efésios 6:10","title":"Força","reflection":"Hoje, experimente colocar isto em prática: Fortaleça-se na fé para os desafios que exigem perseverança e sabedoria. Uma atitude assim pode transformar seu dia."},
+  {"reference":"Mateus 5:16","title":"Exemplo","reflection":"Hoje, experimente colocar isto em prática: Seu exemplo ensina até quando você não fala. Faça o bem de forma sincera. Uma atitude assim pode transformar seu dia."},
+  {"reference":"Provérbios 11:25","title":"Generosidade","reflection":"Hoje, experimente colocar isto em prática: Generosidade também é oferecer tempo, atenção e ajuda, mesmo sem receber nada de volta. Uma atitude assim pode transformar seu dia."},
+  {"reference":"Filipenses 4:6","title":"Oração","reflection":"Hoje, experimente colocar isto em prática: Antes que a ansiedade tome espaço, apresente suas preocupações em oração. Uma atitude assim pode transformar seu dia."},
+  {"reference":"Salmos 19:14","title":"Palavras","reflection":"Hoje, experimente colocar isto em prática: Palavras podem ferir ou curar. Use as suas com verdade e bondade. Uma atitude assim pode transformar seu dia."},
+  {"reference":"1 João 4:7","title":"Amor","reflection":"Hoje, experimente colocar isto em prática: O amor aparece no cuidado prático por quem está ao seu lado. Uma atitude assim pode transformar seu dia."},
+  {"reference":"Romanos 5:3","title":"Paciência","reflection":"Hoje, experimente colocar isto em prática: Aprender a esperar pode amadurecer seu coração. Não desista por causa da demora. Uma atitude assim pode transformar seu dia."},
+  {"reference":"Tiago 4:10","title":"Humildade","reflection":"Hoje, experimente colocar isto em prática: Humildade é admitir limites e continuar disposto a aprender. Uma atitude assim pode transformar seu dia."},
+  {"reference":"Colossenses 3:13","title":"Perdão","reflection":"Hoje, experimente colocar isto em prática: Perdoar não muda o passado, mas pode impedir que a mágoa governe o futuro. Uma atitude assim pode transformar seu dia."},
+  {"reference":"Provérbios 4:23","title":"Coração","reflection":"Hoje, experimente colocar isto em prática: Cuide dos pensamentos que alimenta. O coração também precisa de atenção. Uma atitude assim pode transformar seu dia."},
+  {"reference":"Salmos 119:105","title":"Direção","reflection":"Hoje, experimente colocar isto em prática: Busque direção na Palavra antes de agir por impulso. Uma atitude assim pode transformar seu dia."},
+  {"reference":"Mateus 7:12","title":"Respeito","reflection":"Hoje, experimente colocar isto em prática: Comece oferecendo o mesmo respeito que espera receber. Uma atitude assim pode transformar seu dia."},
+  {"reference":"Hebreus 12:1","title":"Constância","reflection":"Hoje, experimente colocar isto em prática: A constância vence muitos obstáculos que o entusiasmo sozinho não supera. Uma atitude assim pode transformar seu dia."},
+  {"reference":"1 Coríntios 16:14","title":"Amor nas ações","reflection":"Hoje, experimente colocar isto em prática: Faça cada tarefa com amor. Isso muda a forma como você trata as pessoas. Uma atitude assim pode transformar seu dia."},
+  {"reference":"Salmos 27:1","title":"Confiança","reflection":"Hoje, experimente colocar isto em prática: Quando o medo surgir, lembre-se de que Deus pode iluminar o caminho. Uma atitude assim pode transformar seu dia."},
+  {"reference":"Provérbios 18:10","title":"Segurança","reflection":"Hoje, experimente colocar isto em prática: Nem tudo está sob seu controle. Descanse na segurança que vem de Deus. Uma atitude assim pode transformar seu dia."},
+  {"reference":"João 15:12","title":"Amor ao próximo","reflection":"Hoje, experimente colocar isto em prática: Olhe ao redor: alguém pode precisar de sua presença mais do que de um conselho. Uma atitude assim pode transformar seu dia."},
+  {"reference":"Romanos 12:12","title":"Persistência","reflection":"Hoje, experimente colocar isto em prática: Persevere naquilo que é bom, mesmo quando os resultados demorarem. Uma atitude assim pode transformar seu dia."},
+  {"reference":"Salmos 30:5","title":"Recomeço","reflection":"Hoje, experimente colocar isto em prática: Uma noite difícil não define o amanhã. Há espaço para novos começos. Uma atitude assim pode transformar seu dia."},
+  {"reference":"Isaías 43:19","title":"Novos caminhos","reflection":"Hoje, experimente colocar isto em prática: Deus pode abrir possibilidades onde hoje você enxerga apenas obstáculos. Uma atitude assim pode transformar seu dia."},
+  {"reference":"Provérbios 12:25","title":"Encorajamento","reflection":"Hoje, experimente colocar isto em prática: Seja a voz que encoraja, não a que aumenta o peso de quem sofre. Uma atitude assim pode transformar seu dia."},
+  {"reference":"2 Coríntios 9:7","title":"Generosidade","reflection":"Hoje, experimente colocar isto em prática: Compartilhe com alegria o que você pode oferecer. A generosidade contagia. Uma atitude assim pode transformar seu dia."},
+  {"reference":"Tiago 3:17","title":"Sabedoria pacífica","reflection":"Hoje, experimente colocar isto em prática: A sabedoria se revela pela paz e pela gentileza nas escolhas. Uma atitude assim pode transformar seu dia."},
+  {"reference":"Salmos 56:3","title":"Confiança no medo","reflection":"Hoje, experimente colocar isto em prática: Você pode sentir medo e ainda assim confiar. Dê um passo de cada vez. Uma atitude assim pode transformar seu dia."},
+  {"reference":"Mateus 22:39","title":"Cuidado com o outro","reflection":"Hoje, experimente colocar isto em prática: O amor ao próximo começa nas necessidades das pessoas perto de você. Uma atitude assim pode transformar seu dia."},
+  {"reference":"1 Pedro 4:8","title":"Amor e perdão","reflection":"Hoje, experimente colocar isto em prática: Escolha a reconciliação quando for possível. O amor não precisa guardar rancor. Uma atitude assim pode transformar seu dia."},
+  {"reference":"Romanos 14:19","title":"Edificação","reflection":"Hoje, experimente colocar isto em prática: Faça o que fortalece o grupo, em vez de insistir apenas em ter razão. Uma atitude assim pode transformar seu dia."},
+  {"reference":"Provérbios 21:5","title":"Planejamento","reflection":"Hoje, experimente colocar isto em prática: Planeje com cuidado e aja com disciplina. Metas exigem passos concretos. Uma atitude assim pode transformar seu dia."},
+  {"reference":"Salmos 90:12","title":"Valor do tempo","reflection":"Hoje, experimente colocar isto em prática: Use seu tempo no que constrói histórias e relacionamentos que valem a pena. Uma atitude assim pode transformar seu dia."},
+  {"reference":"João 16:33","title":"Ânimo","reflection":"Hoje, experimente colocar isto em prática: Mesmo diante das dificuldades, mantenha o ânimo e a esperança. Uma atitude assim pode transformar seu dia."},
+  {"reference":"Efésios 4:2","title":"Paciência e humildade","reflection":"Hoje, experimente colocar isto em prática: Conviver bem pede paciência para ouvir e humildade para ceder. Uma atitude assim pode transformar seu dia."},
+  {"reference":"Lamentações 3:23","title":"Renovação","reflection":"Hoje, experimente colocar isto em prática: Cada manhã é uma oportunidade de renovação. Não viva preso ao erro de ontem. Uma atitude assim pode transformar seu dia."},
+  {"reference":"Deuteronômio 31:8","title":"Presença de Deus","reflection":"Hoje, experimente colocar isto em prática: Você não precisa percorrer o caminho sozinho. Confie na presença de Deus. Uma atitude assim pode transformar seu dia."},
+  {"reference":"Provérbios 16:3","title":"Planos e dedicação","reflection":"Para levar este ensinamento ao cotidiano: Entregue seus planos a Deus e faça bem a sua parte. Bons resultados começam com escolhas responsáveis. Esse testemunho faz diferença no grupo e em casa."},
+  {"reference":"Salmos 133:1","title":"União","reflection":"Para levar este ensinamento ao cotidiano: União não significa pensar igual. É respeitar as diferenças e permanecer junto quando alguém precisa. Esse testemunho faz diferença no grupo e em casa."},
+  {"reference":"Filipenses 4:13","title":"Perseverança","reflection":"Para levar este ensinamento ao cotidiano: Nem todo avanço é rápido. Continue com fé e coragem, mesmo quando o caminho parecer difícil. Esse testemunho faz diferença no grupo e em casa."},
+  {"reference":"Gálatas 6:9","title":"Fazer o bem","reflection":"Para levar este ensinamento ao cotidiano: Faça o bem sem esperar reconhecimento. A bondade mais verdadeira começa nas pequenas ações. Esse testemunho faz diferença no grupo e em casa."},
+  {"reference":"Provérbios 27:17","title":"Amizade","reflection":"Para levar este ensinamento ao cotidiano: Amigos de verdade também ajudam a crescer. Seja alguém que encoraja e corrige com carinho. Esse testemunho faz diferença no grupo e em casa."},
+  {"reference":"Colossenses 3:23","title":"Dedicação","reflection":"Para levar este ensinamento ao cotidiano: Dedicação vale nos grandes desafios e nas tarefas simples. Faça hoje o que estiver ao seu alcance. Esse testemunho faz diferença no grupo e em casa."},
+  {"reference":"Josué 1:9","title":"Coragem","reflection":"Para levar este ensinamento ao cotidiano: Coragem não é ausência de medo. É continuar confiando em Deus apesar dele. Esse testemunho faz diferença no grupo e em casa."},
+  {"reference":"Salmos 23:1","title":"Confiança","reflection":"Para levar este ensinamento ao cotidiano: Nem sempre sabemos o caminho inteiro. Confie no cuidado de Deus a cada novo passo. Esse testemunho faz diferença no grupo e em casa."},
+  {"reference":"Isaías 40:31","title":"Esperança","reflection":"Para levar este ensinamento ao cotidiano: O cansaço não define a sua história. Renove as forças e permita que a esperança volte. Esse testemunho faz diferença no grupo e em casa."},
+  {"reference":"Mateus 5:9","title":"Paz","reflection":"Para levar este ensinamento ao cotidiano: Escolha ser alguém que promove a paz, mesmo quando seria mais fácil prolongar o conflito. Esse testemunho faz diferença no grupo e em casa."},
+  {"reference":"Romanos 12:10","title":"Respeito","reflection":"Para levar este ensinamento ao cotidiano: Respeito é tratar as pessoas com dignidade, inclusive quando elas discordam de você. Esse testemunho faz diferença no grupo e em casa."},
+  {"reference":"1 Coríntios 13:4","title":"Paciência","reflection":"Para levar este ensinamento ao cotidiano: Há força em esperar e ouvir antes de responder. A paciência protege os relacionamentos. Esse testemunho faz diferença no grupo e em casa."},
+  {"reference":"Efésios 4:32","title":"Bondade","reflection":"Para levar este ensinamento ao cotidiano: Um gesto simples pode iluminar o dia de alguém. Pratique a bondade onde estiver. Esse testemunho faz diferença no grupo e em casa."},
+  {"reference":"Tiago 1:5","title":"Sabedoria","reflection":"Para levar este ensinamento ao cotidiano: Antes de decidir, reconheça o que ainda precisa aprender. Peça sabedoria a Deus. Esse testemunho faz diferença no grupo e em casa."},
+  {"reference":"Salmos 46:1","title":"Refúgio","reflection":"Para levar este ensinamento ao cotidiano: Na hora da aflição, lembre-se de que você não precisa carregar tudo sozinho. Esse testemunho faz diferença no grupo e em casa."},
+  {"reference":"Provérbios 3:5","title":"Confiança","reflection":"Para levar este ensinamento ao cotidiano: Mesmo sem compreender cada detalhe, podemos seguir confiando na direção de Deus. Esse testemunho faz diferença no grupo e em casa."},
+  {"reference":"Mateus 6:34","title":"Presente","reflection":"Para levar este ensinamento ao cotidiano: Não deixe a preocupação com amanhã impedir o cuidado com o dia de hoje. Esse testemunho faz diferença no grupo e em casa."},
+  {"reference":"Romanos 15:13","title":"Esperança","reflection":"Para levar este ensinamento ao cotidiano: A esperança permanece mesmo quando nossos planos mudam. Deus continua presente. Esse testemunho faz diferença no grupo e em casa."},
+  {"reference":"1 Tessalonicenses 5:18","title":"Gratidão","reflection":"Para levar este ensinamento ao cotidiano: Reconheça as bênçãos pequenas. A gratidão transforma a maneira de enxergar a vida. Esse testemunho faz diferença no grupo e em casa."},
+  {"reference":"Miquéias 6:8","title":"Justiça","reflection":"Para levar este ensinamento ao cotidiano: Justiça, misericórdia e humildade precisam aparecer nas atitudes, não apenas nas palavras. Esse testemunho faz diferença no grupo e em casa."},
+  {"reference":"Salmos 121:2","title":"Auxílio","reflection":"Para levar este ensinamento ao cotidiano: Pedir ajuda não é sinal de fraqueza. Permita que Deus e as pessoas certas cuidem de você. Esse testemunho faz diferença no grupo e em casa."},
+  {"reference":"João 14:27","title":"Paz interior","reflection":"Para levar este ensinamento ao cotidiano: A verdadeira paz ajuda a atravessar as dificuldades sem perder o coração. Esse testemunho faz diferença no grupo e em casa."},
+  {"reference":"2 Timóteo 1:7","title":"Coragem","reflection":"Para levar este ensinamento ao cotidiano: Enfrente os desafios com coragem e equilíbrio. O medo não precisa decidir por você. Esse testemunho faz diferença no grupo e em casa."},
+  {"reference":"Provérbios 15:1","title":"Gentileza","reflection":"Para levar este ensinamento ao cotidiano: Uma resposta gentil pode impedir uma discussão. Escolha palavras que aproximam. Esse testemunho faz diferença no grupo e em casa."},
+  {"reference":"Hebreus 10:24","title":"Encorajamento","reflection":"Para levar este ensinamento ao cotidiano: Procure alguém para encorajar hoje. Uma palavra sincera pode mudar um dia difícil. Esse testemunho faz diferença no grupo e em casa."},
+  {"reference":"Salmos 37:5","title":"Entrega","reflection":"Para levar este ensinamento ao cotidiano: Entregue suas preocupações a Deus e siga fazendo sua parte com responsabilidade. Esse testemunho faz diferença no grupo e em casa."},
+  {"reference":"Lucas 6:31","title":"Empatia","reflection":"Para levar este ensinamento ao cotidiano: Antes de julgar, tente compreender a realidade do outro. A empatia constrói pontes. Esse testemunho faz diferença no grupo e em casa."},
+  {"reference":"Romanos 12:18","title":"Convivência","reflection":"Para levar este ensinamento ao cotidiano: Nem toda diferença precisa virar conflito. Busque a paz que depende de você. Esse testemunho faz diferença no grupo e em casa."},
+  {"reference":"Filipenses 2:3","title":"Humildade","reflection":"Para levar este ensinamento ao cotidiano: Reconhecer o valor do outro não diminui o seu. A humildade fortalece os laços. Esse testemunho faz diferença no grupo e em casa."},
+  {"reference":"Eclesiastes 3:1","title":"Tempo","reflection":"Para levar este ensinamento ao cotidiano: Cada processo tem seu tempo. Não se compare com o ritmo das outras pessoas. Esse testemunho faz diferença no grupo e em casa."},
+  {"reference":"Salmos 34:8","title":"Bondade divina","reflection":"Para levar este ensinamento ao cotidiano: Perceba a bondade de Deus nas coisas comuns. Nem toda bênção chega fazendo barulho. Esse testemunho faz diferença no grupo e em casa."},
+  {"reference":"Mateus 11:28","title":"Descanso","reflection":"Para levar este ensinamento ao cotidiano: Descansar também faz parte do caminho. Reponha as forças sem culpa. Esse testemunho faz diferença no grupo e em casa."},
+  {"reference":"1 Pedro 5:7","title":"Cuidado","reflection":"Para levar este ensinamento ao cotidiano: Fale com Deus sobre as preocupações que ninguém mais consegue ver. Esse testemunho faz diferença no grupo e em casa."},
+  {"reference":"Isaías 41:10","title":"Firmeza","reflection":"Para levar este ensinamento ao cotidiano: Mesmo em dias inseguros, você pode dar o próximo passo com firmeza. Esse testemunho faz diferença no grupo e em casa."},
+  {"reference":"Salmos 100:4","title":"Gratidão","reflection":"Para levar este ensinamento ao cotidiano: Comece agradecendo pela chance de tentar de novo. Há valor em cada recomeço. Esse testemunho faz diferença no grupo e em casa."},
+  {"reference":"Tiago 1:19","title":"Ouvir","reflection":"Para levar este ensinamento ao cotidiano: Ouça primeiro e responda depois. A atenção é uma forma importante de amor. Esse testemunho faz diferença no grupo e em casa."},
+  {"reference":"Provérbios 17:17","title":"Amigo","reflection":"Para levar este ensinamento ao cotidiano: Amizade se mostra sobretudo quando as coisas não vão bem. Esteja presente. Esse testemunho faz diferença no grupo e em casa."},
+  {"reference":"Gálatas 5:22","title":"Frutos do espírito","reflection":"Para levar este ensinamento ao cotidiano: Que sua fé apareça em amor, alegria, paciência e domínio próprio. Esse testemunho faz diferença no grupo e em casa."},
+  {"reference":"Romanos 8:28","title":"Propósito","reflection":"Para levar este ensinamento ao cotidiano: Nem todos os acontecimentos fazem sentido de imediato. Continue buscando propósito. Esse testemunho faz diferença no grupo e em casa."},
+  {"reference":"Salmos 91:2","title":"Proteção","reflection":"Para levar este ensinamento ao cotidiano: O cuidado de Deus não depende da ausência de problemas. Confie nele hoje. Esse testemunho faz diferença no grupo e em casa."},
+  {"reference":"Efésios 6:10","title":"Força","reflection":"Para levar este ensinamento ao cotidiano: Fortaleça-se na fé para os desafios que exigem perseverança e sabedoria. Esse testemunho faz diferença no grupo e em casa."},
+  {"reference":"Mateus 5:16","title":"Exemplo","reflection":"Para levar este ensinamento ao cotidiano: Seu exemplo ensina até quando você não fala. Faça o bem de forma sincera. Esse testemunho faz diferença no grupo e em casa."},
+  {"reference":"Provérbios 11:25","title":"Generosidade","reflection":"Para levar este ensinamento ao cotidiano: Generosidade também é oferecer tempo, atenção e ajuda, mesmo sem receber nada de volta. Esse testemunho faz diferença no grupo e em casa."},
+  {"reference":"Filipenses 4:6","title":"Oração","reflection":"Para levar este ensinamento ao cotidiano: Antes que a ansiedade tome espaço, apresente suas preocupações em oração. Esse testemunho faz diferença no grupo e em casa."},
+  {"reference":"Salmos 19:14","title":"Palavras","reflection":"Para levar este ensinamento ao cotidiano: Palavras podem ferir ou curar. Use as suas com verdade e bondade. Esse testemunho faz diferença no grupo e em casa."},
+  {"reference":"1 João 4:7","title":"Amor","reflection":"Para levar este ensinamento ao cotidiano: O amor aparece no cuidado prático por quem está ao seu lado. Esse testemunho faz diferença no grupo e em casa."},
+  {"reference":"Romanos 5:3","title":"Paciência","reflection":"Para levar este ensinamento ao cotidiano: Aprender a esperar pode amadurecer seu coração. Não desista por causa da demora. Esse testemunho faz diferença no grupo e em casa."},
+  {"reference":"Tiago 4:10","title":"Humildade","reflection":"Para levar este ensinamento ao cotidiano: Humildade é admitir limites e continuar disposto a aprender. Esse testemunho faz diferença no grupo e em casa."},
+  {"reference":"Colossenses 3:13","title":"Perdão","reflection":"Para levar este ensinamento ao cotidiano: Perdoar não muda o passado, mas pode impedir que a mágoa governe o futuro. Esse testemunho faz diferença no grupo e em casa."},
+  {"reference":"Provérbios 4:23","title":"Coração","reflection":"Para levar este ensinamento ao cotidiano: Cuide dos pensamentos que alimenta. O coração também precisa de atenção. Esse testemunho faz diferença no grupo e em casa."},
+  {"reference":"Salmos 119:105","title":"Direção","reflection":"Para levar este ensinamento ao cotidiano: Busque direção na Palavra antes de agir por impulso. Esse testemunho faz diferença no grupo e em casa."},
+  {"reference":"Mateus 7:12","title":"Respeito","reflection":"Para levar este ensinamento ao cotidiano: Comece oferecendo o mesmo respeito que espera receber. Esse testemunho faz diferença no grupo e em casa."},
+  {"reference":"Hebreus 12:1","title":"Constância","reflection":"Para levar este ensinamento ao cotidiano: A constância vence muitos obstáculos que o entusiasmo sozinho não supera. Esse testemunho faz diferença no grupo e em casa."},
+  {"reference":"1 Coríntios 16:14","title":"Amor nas ações","reflection":"Para levar este ensinamento ao cotidiano: Faça cada tarefa com amor. Isso muda a forma como você trata as pessoas. Esse testemunho faz diferença no grupo e em casa."},
+  {"reference":"Salmos 27:1","title":"Confiança","reflection":"Para levar este ensinamento ao cotidiano: Quando o medo surgir, lembre-se de que Deus pode iluminar o caminho. Esse testemunho faz diferença no grupo e em casa."},
+  {"reference":"Provérbios 18:10","title":"Segurança","reflection":"Para levar este ensinamento ao cotidiano: Nem tudo está sob seu controle. Descanse na segurança que vem de Deus. Esse testemunho faz diferença no grupo e em casa."},
+  {"reference":"João 15:12","title":"Amor ao próximo","reflection":"Para levar este ensinamento ao cotidiano: Olhe ao redor: alguém pode precisar de sua presença mais do que de um conselho. Esse testemunho faz diferença no grupo e em casa."},
+  {"reference":"Romanos 12:12","title":"Persistência","reflection":"Para levar este ensinamento ao cotidiano: Persevere naquilo que é bom, mesmo quando os resultados demorarem. Esse testemunho faz diferença no grupo e em casa."},
+  {"reference":"Salmos 30:5","title":"Recomeço","reflection":"Para levar este ensinamento ao cotidiano: Uma noite difícil não define o amanhã. Há espaço para novos começos. Esse testemunho faz diferença no grupo e em casa."},
+  {"reference":"Isaías 43:19","title":"Novos caminhos","reflection":"Para levar este ensinamento ao cotidiano: Deus pode abrir possibilidades onde hoje você enxerga apenas obstáculos. Esse testemunho faz diferença no grupo e em casa."},
+  {"reference":"Provérbios 12:25","title":"Encorajamento","reflection":"Para levar este ensinamento ao cotidiano: Seja a voz que encoraja, não a que aumenta o peso de quem sofre. Esse testemunho faz diferença no grupo e em casa."},
+  {"reference":"2 Coríntios 9:7","title":"Generosidade","reflection":"Para levar este ensinamento ao cotidiano: Compartilhe com alegria o que você pode oferecer. A generosidade contagia. Esse testemunho faz diferença no grupo e em casa."},
+  {"reference":"Tiago 3:17","title":"Sabedoria pacífica","reflection":"Para levar este ensinamento ao cotidiano: A sabedoria se revela pela paz e pela gentileza nas escolhas. Esse testemunho faz diferença no grupo e em casa."},
+  {"reference":"Salmos 56:3","title":"Confiança no medo","reflection":"Para levar este ensinamento ao cotidiano: Você pode sentir medo e ainda assim confiar. Dê um passo de cada vez. Esse testemunho faz diferença no grupo e em casa."},
+  {"reference":"Mateus 22:39","title":"Cuidado com o outro","reflection":"Para levar este ensinamento ao cotidiano: O amor ao próximo começa nas necessidades das pessoas perto de você. Esse testemunho faz diferença no grupo e em casa."},
+  {"reference":"1 Pedro 4:8","title":"Amor e perdão","reflection":"Para levar este ensinamento ao cotidiano: Escolha a reconciliação quando for possível. O amor não precisa guardar rancor. Esse testemunho faz diferença no grupo e em casa."},
+  {"reference":"Romanos 14:19","title":"Edificação","reflection":"Para levar este ensinamento ao cotidiano: Faça o que fortalece o grupo, em vez de insistir apenas em ter razão. Esse testemunho faz diferença no grupo e em casa."},
+  {"reference":"Provérbios 21:5","title":"Planejamento","reflection":"Para levar este ensinamento ao cotidiano: Planeje com cuidado e aja com disciplina. Metas exigem passos concretos. Esse testemunho faz diferença no grupo e em casa."},
+  {"reference":"Salmos 90:12","title":"Valor do tempo","reflection":"Para levar este ensinamento ao cotidiano: Use seu tempo no que constrói histórias e relacionamentos que valem a pena. Esse testemunho faz diferença no grupo e em casa."},
+  {"reference":"João 16:33","title":"Ânimo","reflection":"Para levar este ensinamento ao cotidiano: Mesmo diante das dificuldades, mantenha o ânimo e a esperança. Esse testemunho faz diferença no grupo e em casa."},
+  {"reference":"Efésios 4:2","title":"Paciência e humildade","reflection":"Para levar este ensinamento ao cotidiano: Conviver bem pede paciência para ouvir e humildade para ceder. Esse testemunho faz diferença no grupo e em casa."},
+  {"reference":"Lamentações 3:23","title":"Renovação","reflection":"Para levar este ensinamento ao cotidiano: Cada manhã é uma oportunidade de renovação. Não viva preso ao erro de ontem. Esse testemunho faz diferença no grupo e em casa."},
+  {"reference":"Deuteronômio 31:8","title":"Presença de Deus","reflection":"Para levar este ensinamento ao cotidiano: Você não precisa percorrer o caminho sozinho. Confie na presença de Deus. Esse testemunho faz diferença no grupo e em casa."},
+  {"reference":"Provérbios 16:3","title":"Planos e dedicação","reflection":"Dentro e fora do campo, vale lembrar: Entregue seus planos a Deus e faça bem a sua parte. Bons resultados começam com escolhas responsáveis. Faça disso uma escolha consciente."},
+  {"reference":"Salmos 133:1","title":"União","reflection":"Dentro e fora do campo, vale lembrar: União não significa pensar igual. É respeitar as diferenças e permanecer junto quando alguém precisa. Faça disso uma escolha consciente."},
+  {"reference":"Filipenses 4:13","title":"Perseverança","reflection":"Dentro e fora do campo, vale lembrar: Nem todo avanço é rápido. Continue com fé e coragem, mesmo quando o caminho parecer difícil. Faça disso uma escolha consciente."},
+  {"reference":"Gálatas 6:9","title":"Fazer o bem","reflection":"Dentro e fora do campo, vale lembrar: Faça o bem sem esperar reconhecimento. A bondade mais verdadeira começa nas pequenas ações. Faça disso uma escolha consciente."},
+  {"reference":"Provérbios 27:17","title":"Amizade","reflection":"Dentro e fora do campo, vale lembrar: Amigos de verdade também ajudam a crescer. Seja alguém que encoraja e corrige com carinho. Faça disso uma escolha consciente."},
+  {"reference":"Colossenses 3:23","title":"Dedicação","reflection":"Dentro e fora do campo, vale lembrar: Dedicação vale nos grandes desafios e nas tarefas simples. Faça hoje o que estiver ao seu alcance. Faça disso uma escolha consciente."},
+  {"reference":"Josué 1:9","title":"Coragem","reflection":"Dentro e fora do campo, vale lembrar: Coragem não é ausência de medo. É continuar confiando em Deus apesar dele. Faça disso uma escolha consciente."},
+  {"reference":"Salmos 23:1","title":"Confiança","reflection":"Dentro e fora do campo, vale lembrar: Nem sempre sabemos o caminho inteiro. Confie no cuidado de Deus a cada novo passo. Faça disso uma escolha consciente."},
+  {"reference":"Isaías 40:31","title":"Esperança","reflection":"Dentro e fora do campo, vale lembrar: O cansaço não define a sua história. Renove as forças e permita que a esperança volte. Faça disso uma escolha consciente."},
+  {"reference":"Mateus 5:9","title":"Paz","reflection":"Dentro e fora do campo, vale lembrar: Escolha ser alguém que promove a paz, mesmo quando seria mais fácil prolongar o conflito. Faça disso uma escolha consciente."},
+  {"reference":"Romanos 12:10","title":"Respeito","reflection":"Dentro e fora do campo, vale lembrar: Respeito é tratar as pessoas com dignidade, inclusive quando elas discordam de você. Faça disso uma escolha consciente."},
+  {"reference":"1 Coríntios 13:4","title":"Paciência","reflection":"Dentro e fora do campo, vale lembrar: Há força em esperar e ouvir antes de responder. A paciência protege os relacionamentos. Faça disso uma escolha consciente."},
+  {"reference":"Efésios 4:32","title":"Bondade","reflection":"Dentro e fora do campo, vale lembrar: Um gesto simples pode iluminar o dia de alguém. Pratique a bondade onde estiver. Faça disso uma escolha consciente."},
+  {"reference":"Tiago 1:5","title":"Sabedoria","reflection":"Dentro e fora do campo, vale lembrar: Antes de decidir, reconheça o que ainda precisa aprender. Peça sabedoria a Deus. Faça disso uma escolha consciente."},
+  {"reference":"Salmos 46:1","title":"Refúgio","reflection":"Dentro e fora do campo, vale lembrar: Na hora da aflição, lembre-se de que você não precisa carregar tudo sozinho. Faça disso uma escolha consciente."},
+  {"reference":"Provérbios 3:5","title":"Confiança","reflection":"Dentro e fora do campo, vale lembrar: Mesmo sem compreender cada detalhe, podemos seguir confiando na direção de Deus. Faça disso uma escolha consciente."},
+  {"reference":"Mateus 6:34","title":"Presente","reflection":"Dentro e fora do campo, vale lembrar: Não deixe a preocupação com amanhã impedir o cuidado com o dia de hoje. Faça disso uma escolha consciente."},
+  {"reference":"Romanos 15:13","title":"Esperança","reflection":"Dentro e fora do campo, vale lembrar: A esperança permanece mesmo quando nossos planos mudam. Deus continua presente. Faça disso uma escolha consciente."},
+  {"reference":"1 Tessalonicenses 5:18","title":"Gratidão","reflection":"Dentro e fora do campo, vale lembrar: Reconheça as bênçãos pequenas. A gratidão transforma a maneira de enxergar a vida. Faça disso uma escolha consciente."},
+  {"reference":"Miquéias 6:8","title":"Justiça","reflection":"Dentro e fora do campo, vale lembrar: Justiça, misericórdia e humildade precisam aparecer nas atitudes, não apenas nas palavras. Faça disso uma escolha consciente."},
+  {"reference":"Salmos 121:2","title":"Auxílio","reflection":"Dentro e fora do campo, vale lembrar: Pedir ajuda não é sinal de fraqueza. Permita que Deus e as pessoas certas cuidem de você. Faça disso uma escolha consciente."},
+  {"reference":"João 14:27","title":"Paz interior","reflection":"Dentro e fora do campo, vale lembrar: A verdadeira paz ajuda a atravessar as dificuldades sem perder o coração. Faça disso uma escolha consciente."},
+  {"reference":"2 Timóteo 1:7","title":"Coragem","reflection":"Dentro e fora do campo, vale lembrar: Enfrente os desafios com coragem e equilíbrio. O medo não precisa decidir por você. Faça disso uma escolha consciente."},
+  {"reference":"Provérbios 15:1","title":"Gentileza","reflection":"Dentro e fora do campo, vale lembrar: Uma resposta gentil pode impedir uma discussão. Escolha palavras que aproximam. Faça disso uma escolha consciente."},
+  {"reference":"Hebreus 10:24","title":"Encorajamento","reflection":"Dentro e fora do campo, vale lembrar: Procure alguém para encorajar hoje. Uma palavra sincera pode mudar um dia difícil. Faça disso uma escolha consciente."},
+  {"reference":"Salmos 37:5","title":"Entrega","reflection":"Dentro e fora do campo, vale lembrar: Entregue suas preocupações a Deus e siga fazendo sua parte com responsabilidade. Faça disso uma escolha consciente."},
+  {"reference":"Lucas 6:31","title":"Empatia","reflection":"Dentro e fora do campo, vale lembrar: Antes de julgar, tente compreender a realidade do outro. A empatia constrói pontes. Faça disso uma escolha consciente."},
+  {"reference":"Romanos 12:18","title":"Convivência","reflection":"Dentro e fora do campo, vale lembrar: Nem toda diferença precisa virar conflito. Busque a paz que depende de você. Faça disso uma escolha consciente."},
+  {"reference":"Filipenses 2:3","title":"Humildade","reflection":"Dentro e fora do campo, vale lembrar: Reconhecer o valor do outro não diminui o seu. A humildade fortalece os laços. Faça disso uma escolha consciente."},
+  {"reference":"Eclesiastes 3:1","title":"Tempo","reflection":"Dentro e fora do campo, vale lembrar: Cada processo tem seu tempo. Não se compare com o ritmo das outras pessoas. Faça disso uma escolha consciente."},
+  {"reference":"Salmos 34:8","title":"Bondade divina","reflection":"Dentro e fora do campo, vale lembrar: Perceba a bondade de Deus nas coisas comuns. Nem toda bênção chega fazendo barulho. Faça disso uma escolha consciente."},
+  {"reference":"Mateus 11:28","title":"Descanso","reflection":"Dentro e fora do campo, vale lembrar: Descansar também faz parte do caminho. Reponha as forças sem culpa. Faça disso uma escolha consciente."},
+  {"reference":"1 Pedro 5:7","title":"Cuidado","reflection":"Dentro e fora do campo, vale lembrar: Fale com Deus sobre as preocupações que ninguém mais consegue ver. Faça disso uma escolha consciente."},
+  {"reference":"Isaías 41:10","title":"Firmeza","reflection":"Dentro e fora do campo, vale lembrar: Mesmo em dias inseguros, você pode dar o próximo passo com firmeza. Faça disso uma escolha consciente."},
+  {"reference":"Salmos 100:4","title":"Gratidão","reflection":"Dentro e fora do campo, vale lembrar: Comece agradecendo pela chance de tentar de novo. Há valor em cada recomeço. Faça disso uma escolha consciente."},
+  {"reference":"Tiago 1:19","title":"Ouvir","reflection":"Dentro e fora do campo, vale lembrar: Ouça primeiro e responda depois. A atenção é uma forma importante de amor. Faça disso uma escolha consciente."},
+  {"reference":"Provérbios 17:17","title":"Amigo","reflection":"Dentro e fora do campo, vale lembrar: Amizade se mostra sobretudo quando as coisas não vão bem. Esteja presente. Faça disso uma escolha consciente."},
+  {"reference":"Gálatas 5:22","title":"Frutos do espírito","reflection":"Dentro e fora do campo, vale lembrar: Que sua fé apareça em amor, alegria, paciência e domínio próprio. Faça disso uma escolha consciente."},
+  {"reference":"Romanos 8:28","title":"Propósito","reflection":"Dentro e fora do campo, vale lembrar: Nem todos os acontecimentos fazem sentido de imediato. Continue buscando propósito. Faça disso uma escolha consciente."},
+  {"reference":"Salmos 91:2","title":"Proteção","reflection":"Dentro e fora do campo, vale lembrar: O cuidado de Deus não depende da ausência de problemas. Confie nele hoje. Faça disso uma escolha consciente."},
+  {"reference":"Efésios 6:10","title":"Força","reflection":"Dentro e fora do campo, vale lembrar: Fortaleça-se na fé para os desafios que exigem perseverança e sabedoria. Faça disso uma escolha consciente."},
+  {"reference":"Mateus 5:16","title":"Exemplo","reflection":"Dentro e fora do campo, vale lembrar: Seu exemplo ensina até quando você não fala. Faça o bem de forma sincera. Faça disso uma escolha consciente."},
+  {"reference":"Provérbios 11:25","title":"Generosidade","reflection":"Dentro e fora do campo, vale lembrar: Generosidade também é oferecer tempo, atenção e ajuda, mesmo sem receber nada de volta. Faça disso uma escolha consciente."},
+  {"reference":"Filipenses 4:6","title":"Oração","reflection":"Dentro e fora do campo, vale lembrar: Antes que a ansiedade tome espaço, apresente suas preocupações em oração. Faça disso uma escolha consciente."},
+  {"reference":"Salmos 19:14","title":"Palavras","reflection":"Dentro e fora do campo, vale lembrar: Palavras podem ferir ou curar. Use as suas com verdade e bondade. Faça disso uma escolha consciente."},
+  {"reference":"1 João 4:7","title":"Amor","reflection":"Dentro e fora do campo, vale lembrar: O amor aparece no cuidado prático por quem está ao seu lado. Faça disso uma escolha consciente."},
+  {"reference":"Romanos 5:3","title":"Paciência","reflection":"Dentro e fora do campo, vale lembrar: Aprender a esperar pode amadurecer seu coração. Não desista por causa da demora. Faça disso uma escolha consciente."},
+  {"reference":"Tiago 4:10","title":"Humildade","reflection":"Dentro e fora do campo, vale lembrar: Humildade é admitir limites e continuar disposto a aprender. Faça disso uma escolha consciente."},
+  {"reference":"Colossenses 3:13","title":"Perdão","reflection":"Dentro e fora do campo, vale lembrar: Perdoar não muda o passado, mas pode impedir que a mágoa governe o futuro. Faça disso uma escolha consciente."},
+  {"reference":"Provérbios 4:23","title":"Coração","reflection":"Dentro e fora do campo, vale lembrar: Cuide dos pensamentos que alimenta. O coração também precisa de atenção. Faça disso uma escolha consciente."},
+  {"reference":"Salmos 119:105","title":"Direção","reflection":"Dentro e fora do campo, vale lembrar: Busque direção na Palavra antes de agir por impulso. Faça disso uma escolha consciente."},
+  {"reference":"Mateus 7:12","title":"Respeito","reflection":"Dentro e fora do campo, vale lembrar: Comece oferecendo o mesmo respeito que espera receber. Faça disso uma escolha consciente."},
+  {"reference":"Hebreus 12:1","title":"Constância","reflection":"Dentro e fora do campo, vale lembrar: A constância vence muitos obstáculos que o entusiasmo sozinho não supera. Faça disso uma escolha consciente."},
+  {"reference":"1 Coríntios 16:14","title":"Amor nas ações","reflection":"Dentro e fora do campo, vale lembrar: Faça cada tarefa com amor. Isso muda a forma como você trata as pessoas. Faça disso uma escolha consciente."},
+  {"reference":"Salmos 27:1","title":"Confiança","reflection":"Dentro e fora do campo, vale lembrar: Quando o medo surgir, lembre-se de que Deus pode iluminar o caminho. Faça disso uma escolha consciente."},
+  {"reference":"Provérbios 18:10","title":"Segurança","reflection":"Dentro e fora do campo, vale lembrar: Nem tudo está sob seu controle. Descanse na segurança que vem de Deus. Faça disso uma escolha consciente."},
+  {"reference":"João 15:12","title":"Amor ao próximo","reflection":"Dentro e fora do campo, vale lembrar: Olhe ao redor: alguém pode precisar de sua presença mais do que de um conselho. Faça disso uma escolha consciente."},
+  {"reference":"Romanos 12:12","title":"Persistência","reflection":"Dentro e fora do campo, vale lembrar: Persevere naquilo que é bom, mesmo quando os resultados demorarem. Faça disso uma escolha consciente."},
+  {"reference":"Salmos 30:5","title":"Recomeço","reflection":"Dentro e fora do campo, vale lembrar: Uma noite difícil não define o amanhã. Há espaço para novos começos. Faça disso uma escolha consciente."},
+  {"reference":"Isaías 43:19","title":"Novos caminhos","reflection":"Dentro e fora do campo, vale lembrar: Deus pode abrir possibilidades onde hoje você enxerga apenas obstáculos. Faça disso uma escolha consciente."},
+  {"reference":"Provérbios 12:25","title":"Encorajamento","reflection":"Dentro e fora do campo, vale lembrar: Seja a voz que encoraja, não a que aumenta o peso de quem sofre. Faça disso uma escolha consciente."},
+  {"reference":"2 Coríntios 9:7","title":"Generosidade","reflection":"Dentro e fora do campo, vale lembrar: Compartilhe com alegria o que você pode oferecer. A generosidade contagia. Faça disso uma escolha consciente."},
+  {"reference":"Tiago 3:17","title":"Sabedoria pacífica","reflection":"Dentro e fora do campo, vale lembrar: A sabedoria se revela pela paz e pela gentileza nas escolhas. Faça disso uma escolha consciente."},
+  {"reference":"Salmos 56:3","title":"Confiança no medo","reflection":"Dentro e fora do campo, vale lembrar: Você pode sentir medo e ainda assim confiar. Dê um passo de cada vez. Faça disso uma escolha consciente."},
+  {"reference":"Mateus 22:39","title":"Cuidado com o outro","reflection":"Dentro e fora do campo, vale lembrar: O amor ao próximo começa nas necessidades das pessoas perto de você. Faça disso uma escolha consciente."},
+  {"reference":"1 Pedro 4:8","title":"Amor e perdão","reflection":"Dentro e fora do campo, vale lembrar: Escolha a reconciliação quando for possível. O amor não precisa guardar rancor. Faça disso uma escolha consciente."},
+  {"reference":"Romanos 14:19","title":"Edificação","reflection":"Dentro e fora do campo, vale lembrar: Faça o que fortalece o grupo, em vez de insistir apenas em ter razão. Faça disso uma escolha consciente."},
+  {"reference":"Provérbios 21:5","title":"Planejamento","reflection":"Dentro e fora do campo, vale lembrar: Planeje com cuidado e aja com disciplina. Metas exigem passos concretos. Faça disso uma escolha consciente."},
+  {"reference":"Salmos 90:12","title":"Valor do tempo","reflection":"Dentro e fora do campo, vale lembrar: Use seu tempo no que constrói histórias e relacionamentos que valem a pena. Faça disso uma escolha consciente."},
+  {"reference":"João 16:33","title":"Ânimo","reflection":"Dentro e fora do campo, vale lembrar: Mesmo diante das dificuldades, mantenha o ânimo e a esperança. Faça disso uma escolha consciente."},
+  {"reference":"Efésios 4:2","title":"Paciência e humildade","reflection":"Dentro e fora do campo, vale lembrar: Conviver bem pede paciência para ouvir e humildade para ceder. Faça disso uma escolha consciente."},
+  {"reference":"Lamentações 3:23","title":"Renovação","reflection":"Dentro e fora do campo, vale lembrar: Cada manhã é uma oportunidade de renovação. Não viva preso ao erro de ontem. Faça disso uma escolha consciente."},
+  {"reference":"Deuteronômio 31:8","title":"Presença de Deus","reflection":"Dentro e fora do campo, vale lembrar: Você não precisa percorrer o caminho sozinho. Confie na presença de Deus. Faça disso uma escolha consciente."},
+  {"reference":"Provérbios 16:3","title":"Planos e dedicação","reflection":"Um convite para este dia: Entregue seus planos a Deus e faça bem a sua parte. Bons resultados começam com escolhas responsáveis. Fé vivida aparece nas pequenas coisas."},
+  {"reference":"Salmos 133:1","title":"União","reflection":"Um convite para este dia: União não significa pensar igual. É respeitar as diferenças e permanecer junto quando alguém precisa. Fé vivida aparece nas pequenas coisas."},
+  {"reference":"Filipenses 4:13","title":"Perseverança","reflection":"Um convite para este dia: Nem todo avanço é rápido. Continue com fé e coragem, mesmo quando o caminho parecer difícil. Fé vivida aparece nas pequenas coisas."},
+  {"reference":"Gálatas 6:9","title":"Fazer o bem","reflection":"Um convite para este dia: Faça o bem sem esperar reconhecimento. A bondade mais verdadeira começa nas pequenas ações. Fé vivida aparece nas pequenas coisas."},
+  {"reference":"Provérbios 27:17","title":"Amizade","reflection":"Um convite para este dia: Amigos de verdade também ajudam a crescer. Seja alguém que encoraja e corrige com carinho. Fé vivida aparece nas pequenas coisas."},
+  {"reference":"Colossenses 3:23","title":"Dedicação","reflection":"Um convite para este dia: Dedicação vale nos grandes desafios e nas tarefas simples. Faça hoje o que estiver ao seu alcance. Fé vivida aparece nas pequenas coisas."},
+  {"reference":"Josué 1:9","title":"Coragem","reflection":"Um convite para este dia: Coragem não é ausência de medo. É continuar confiando em Deus apesar dele. Fé vivida aparece nas pequenas coisas."},
+  {"reference":"Salmos 23:1","title":"Confiança","reflection":"Um convite para este dia: Nem sempre sabemos o caminho inteiro. Confie no cuidado de Deus a cada novo passo. Fé vivida aparece nas pequenas coisas."},
+  {"reference":"Isaías 40:31","title":"Esperança","reflection":"Um convite para este dia: O cansaço não define a sua história. Renove as forças e permita que a esperança volte. Fé vivida aparece nas pequenas coisas."},
+  {"reference":"Mateus 5:9","title":"Paz","reflection":"Um convite para este dia: Escolha ser alguém que promove a paz, mesmo quando seria mais fácil prolongar o conflito. Fé vivida aparece nas pequenas coisas."},
+  {"reference":"Romanos 12:10","title":"Respeito","reflection":"Um convite para este dia: Respeito é tratar as pessoas com dignidade, inclusive quando elas discordam de você. Fé vivida aparece nas pequenas coisas."},
+  {"reference":"1 Coríntios 13:4","title":"Paciência","reflection":"Um convite para este dia: Há força em esperar e ouvir antes de responder. A paciência protege os relacionamentos. Fé vivida aparece nas pequenas coisas."},
+  {"reference":"Efésios 4:32","title":"Bondade","reflection":"Um convite para este dia: Um gesto simples pode iluminar o dia de alguém. Pratique a bondade onde estiver. Fé vivida aparece nas pequenas coisas."},
+  {"reference":"Tiago 1:5","title":"Sabedoria","reflection":"Um convite para este dia: Antes de decidir, reconheça o que ainda precisa aprender. Peça sabedoria a Deus. Fé vivida aparece nas pequenas coisas."},
+  {"reference":"Salmos 46:1","title":"Refúgio","reflection":"Um convite para este dia: Na hora da aflição, lembre-se de que você não precisa carregar tudo sozinho. Fé vivida aparece nas pequenas coisas."},
+  {"reference":"Provérbios 3:5","title":"Confiança","reflection":"Um convite para este dia: Mesmo sem compreender cada detalhe, podemos seguir confiando na direção de Deus. Fé vivida aparece nas pequenas coisas."},
+  {"reference":"Mateus 6:34","title":"Presente","reflection":"Um convite para este dia: Não deixe a preocupação com amanhã impedir o cuidado com o dia de hoje. Fé vivida aparece nas pequenas coisas."},
+  {"reference":"Romanos 15:13","title":"Esperança","reflection":"Um convite para este dia: A esperança permanece mesmo quando nossos planos mudam. Deus continua presente. Fé vivida aparece nas pequenas coisas."},
+  {"reference":"1 Tessalonicenses 5:18","title":"Gratidão","reflection":"Um convite para este dia: Reconheça as bênçãos pequenas. A gratidão transforma a maneira de enxergar a vida. Fé vivida aparece nas pequenas coisas."},
+  {"reference":"Miquéias 6:8","title":"Justiça","reflection":"Um convite para este dia: Justiça, misericórdia e humildade precisam aparecer nas atitudes, não apenas nas palavras. Fé vivida aparece nas pequenas coisas."},
+  {"reference":"Salmos 121:2","title":"Auxílio","reflection":"Um convite para este dia: Pedir ajuda não é sinal de fraqueza. Permita que Deus e as pessoas certas cuidem de você. Fé vivida aparece nas pequenas coisas."},
+  {"reference":"João 14:27","title":"Paz interior","reflection":"Um convite para este dia: A verdadeira paz ajuda a atravessar as dificuldades sem perder o coração. Fé vivida aparece nas pequenas coisas."},
+  {"reference":"2 Timóteo 1:7","title":"Coragem","reflection":"Um convite para este dia: Enfrente os desafios com coragem e equilíbrio. O medo não precisa decidir por você. Fé vivida aparece nas pequenas coisas."},
+  {"reference":"Provérbios 15:1","title":"Gentileza","reflection":"Um convite para este dia: Uma resposta gentil pode impedir uma discussão. Escolha palavras que aproximam. Fé vivida aparece nas pequenas coisas."},
+  {"reference":"Hebreus 10:24","title":"Encorajamento","reflection":"Um convite para este dia: Procure alguém para encorajar hoje. Uma palavra sincera pode mudar um dia difícil. Fé vivida aparece nas pequenas coisas."},
+  {"reference":"Salmos 37:5","title":"Entrega","reflection":"Um convite para este dia: Entregue suas preocupações a Deus e siga fazendo sua parte com responsabilidade. Fé vivida aparece nas pequenas coisas."},
+  {"reference":"Lucas 6:31","title":"Empatia","reflection":"Um convite para este dia: Antes de julgar, tente compreender a realidade do outro. A empatia constrói pontes. Fé vivida aparece nas pequenas coisas."},
+  {"reference":"Romanos 12:18","title":"Convivência","reflection":"Um convite para este dia: Nem toda diferença precisa virar conflito. Busque a paz que depende de você. Fé vivida aparece nas pequenas coisas."},
+  {"reference":"Filipenses 2:3","title":"Humildade","reflection":"Um convite para este dia: Reconhecer o valor do outro não diminui o seu. A humildade fortalece os laços. Fé vivida aparece nas pequenas coisas."},
+  {"reference":"Eclesiastes 3:1","title":"Tempo","reflection":"Um convite para este dia: Cada processo tem seu tempo. Não se compare com o ritmo das outras pessoas. Fé vivida aparece nas pequenas coisas."},
+  {"reference":"Salmos 34:8","title":"Bondade divina","reflection":"Um convite para este dia: Perceba a bondade de Deus nas coisas comuns. Nem toda bênção chega fazendo barulho. Fé vivida aparece nas pequenas coisas."},
+  {"reference":"Mateus 11:28","title":"Descanso","reflection":"Um convite para este dia: Descansar também faz parte do caminho. Reponha as forças sem culpa. Fé vivida aparece nas pequenas coisas."},
+  {"reference":"1 Pedro 5:7","title":"Cuidado","reflection":"Um convite para este dia: Fale com Deus sobre as preocupações que ninguém mais consegue ver. Fé vivida aparece nas pequenas coisas."},
+  {"reference":"Isaías 41:10","title":"Firmeza","reflection":"Um convite para este dia: Mesmo em dias inseguros, você pode dar o próximo passo com firmeza. Fé vivida aparece nas pequenas coisas."},
+  {"reference":"Salmos 100:4","title":"Gratidão","reflection":"Um convite para este dia: Comece agradecendo pela chance de tentar de novo. Há valor em cada recomeço. Fé vivida aparece nas pequenas coisas."},
+  {"reference":"Tiago 1:19","title":"Ouvir","reflection":"Um convite para este dia: Ouça primeiro e responda depois. A atenção é uma forma importante de amor. Fé vivida aparece nas pequenas coisas."},
+  {"reference":"Provérbios 17:17","title":"Amigo","reflection":"Um convite para este dia: Amizade se mostra sobretudo quando as coisas não vão bem. Esteja presente. Fé vivida aparece nas pequenas coisas."},
+  {"reference":"Gálatas 5:22","title":"Frutos do espírito","reflection":"Um convite para este dia: Que sua fé apareça em amor, alegria, paciência e domínio próprio. Fé vivida aparece nas pequenas coisas."},
+  {"reference":"Romanos 8:28","title":"Propósito","reflection":"Um convite para este dia: Nem todos os acontecimentos fazem sentido de imediato. Continue buscando propósito. Fé vivida aparece nas pequenas coisas."},
+  {"reference":"Salmos 91:2","title":"Proteção","reflection":"Um convite para este dia: O cuidado de Deus não depende da ausência de problemas. Confie nele hoje. Fé vivida aparece nas pequenas coisas."},
+  {"reference":"Efésios 6:10","title":"Força","reflection":"Um convite para este dia: Fortaleça-se na fé para os desafios que exigem perseverança e sabedoria. Fé vivida aparece nas pequenas coisas."},
+  {"reference":"Mateus 5:16","title":"Exemplo","reflection":"Um convite para este dia: Seu exemplo ensina até quando você não fala. Faça o bem de forma sincera. Fé vivida aparece nas pequenas coisas."},
+  {"reference":"Provérbios 11:25","title":"Generosidade","reflection":"Um convite para este dia: Generosidade também é oferecer tempo, atenção e ajuda, mesmo sem receber nada de volta. Fé vivida aparece nas pequenas coisas."},
+  {"reference":"Filipenses 4:6","title":"Oração","reflection":"Um convite para este dia: Antes que a ansiedade tome espaço, apresente suas preocupações em oração. Fé vivida aparece nas pequenas coisas."},
+  {"reference":"Salmos 19:14","title":"Palavras","reflection":"Um convite para este dia: Palavras podem ferir ou curar. Use as suas com verdade e bondade. Fé vivida aparece nas pequenas coisas."},
+  {"reference":"1 João 4:7","title":"Amor","reflection":"Um convite para este dia: O amor aparece no cuidado prático por quem está ao seu lado. Fé vivida aparece nas pequenas coisas."},
+  {"reference":"Romanos 5:3","title":"Paciência","reflection":"Um convite para este dia: Aprender a esperar pode amadurecer seu coração. Não desista por causa da demora. Fé vivida aparece nas pequenas coisas."},
+  {"reference":"Tiago 4:10","title":"Humildade","reflection":"Um convite para este dia: Humildade é admitir limites e continuar disposto a aprender. Fé vivida aparece nas pequenas coisas."},
+  {"reference":"Colossenses 3:13","title":"Perdão","reflection":"Um convite para este dia: Perdoar não muda o passado, mas pode impedir que a mágoa governe o futuro. Fé vivida aparece nas pequenas coisas."},
+  {"reference":"Provérbios 4:23","title":"Coração","reflection":"Um convite para este dia: Cuide dos pensamentos que alimenta. O coração também precisa de atenção. Fé vivida aparece nas pequenas coisas."},
+  {"reference":"Salmos 119:105","title":"Direção","reflection":"Um convite para este dia: Busque direção na Palavra antes de agir por impulso. Fé vivida aparece nas pequenas coisas."},
+  {"reference":"Mateus 7:12","title":"Respeito","reflection":"Um convite para este dia: Comece oferecendo o mesmo respeito que espera receber. Fé vivida aparece nas pequenas coisas."},
+  {"reference":"Hebreus 12:1","title":"Constância","reflection":"Um convite para este dia: A constância vence muitos obstáculos que o entusiasmo sozinho não supera. Fé vivida aparece nas pequenas coisas."},
+  {"reference":"1 Coríntios 16:14","title":"Amor nas ações","reflection":"Um convite para este dia: Faça cada tarefa com amor. Isso muda a forma como você trata as pessoas. Fé vivida aparece nas pequenas coisas."},
+  {"reference":"Salmos 27:1","title":"Confiança","reflection":"Um convite para este dia: Quando o medo surgir, lembre-se de que Deus pode iluminar o caminho. Fé vivida aparece nas pequenas coisas."},
+  {"reference":"Provérbios 18:10","title":"Segurança","reflection":"Um convite para este dia: Nem tudo está sob seu controle. Descanse na segurança que vem de Deus. Fé vivida aparece nas pequenas coisas."},
+  {"reference":"João 15:12","title":"Amor ao próximo","reflection":"Um convite para este dia: Olhe ao redor: alguém pode precisar de sua presença mais do que de um conselho. Fé vivida aparece nas pequenas coisas."},
+  {"reference":"Romanos 12:12","title":"Persistência","reflection":"Um convite para este dia: Persevere naquilo que é bom, mesmo quando os resultados demorarem. Fé vivida aparece nas pequenas coisas."},
+  {"reference":"Salmos 30:5","title":"Recomeço","reflection":"Um convite para este dia: Uma noite difícil não define o amanhã. Há espaço para novos começos. Fé vivida aparece nas pequenas coisas."},
+  {"reference":"Isaías 43:19","title":"Novos caminhos","reflection":"Um convite para este dia: Deus pode abrir possibilidades onde hoje você enxerga apenas obstáculos. Fé vivida aparece nas pequenas coisas."},
+  {"reference":"Provérbios 12:25","title":"Encorajamento","reflection":"Um convite para este dia: Seja a voz que encoraja, não a que aumenta o peso de quem sofre. Fé vivida aparece nas pequenas coisas."},
+  {"reference":"2 Coríntios 9:7","title":"Generosidade","reflection":"Um convite para este dia: Compartilhe com alegria o que você pode oferecer. A generosidade contagia. Fé vivida aparece nas pequenas coisas."},
+  {"reference":"Tiago 3:17","title":"Sabedoria pacífica","reflection":"Um convite para este dia: A sabedoria se revela pela paz e pela gentileza nas escolhas. Fé vivida aparece nas pequenas coisas."},
+  {"reference":"Salmos 56:3","title":"Confiança no medo","reflection":"Um convite para este dia: Você pode sentir medo e ainda assim confiar. Dê um passo de cada vez. Fé vivida aparece nas pequenas coisas."},
+  {"reference":"Mateus 22:39","title":"Cuidado com o outro","reflection":"Um convite para este dia: O amor ao próximo começa nas necessidades das pessoas perto de você. Fé vivida aparece nas pequenas coisas."},
+  {"reference":"1 Pedro 4:8","title":"Amor e perdão","reflection":"Um convite para este dia: Escolha a reconciliação quando for possível. O amor não precisa guardar rancor. Fé vivida aparece nas pequenas coisas."},
+  {"reference":"Romanos 14:19","title":"Edificação","reflection":"Um convite para este dia: Faça o que fortalece o grupo, em vez de insistir apenas em ter razão. Fé vivida aparece nas pequenas coisas."},
+  {"reference":"Provérbios 21:5","title":"Planejamento","reflection":"Um convite para este dia: Planeje com cuidado e aja com disciplina. Metas exigem passos concretos. Fé vivida aparece nas pequenas coisas."},
+  {"reference":"Salmos 90:12","title":"Valor do tempo","reflection":"Um convite para este dia: Use seu tempo no que constrói histórias e relacionamentos que valem a pena. Fé vivida aparece nas pequenas coisas."},
+  {"reference":"João 16:33","title":"Ânimo","reflection":"Um convite para este dia: Mesmo diante das dificuldades, mantenha o ânimo e a esperança. Fé vivida aparece nas pequenas coisas."},
+  {"reference":"Efésios 4:2","title":"Paciência e humildade","reflection":"Um convite para este dia: Conviver bem pede paciência para ouvir e humildade para ceder. Fé vivida aparece nas pequenas coisas."},
+  {"reference":"Lamentações 3:23","title":"Renovação","reflection":"Um convite para este dia: Cada manhã é uma oportunidade de renovação. Não viva preso ao erro de ontem. Fé vivida aparece nas pequenas coisas."},
+  {"reference":"Deuteronômio 31:8","title":"Presença de Deus","reflection":"Um convite para este dia: Você não precisa percorrer o caminho sozinho. Confie na presença de Deus. Fé vivida aparece nas pequenas coisas."}
 ];
 export function annualMessageForDate(date: string): DailyMessage {
   const [year,month,day]=date.split("-").map(Number);
