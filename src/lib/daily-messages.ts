@@ -1,6 +1,6 @@
 export type DailyMessage = { reference: string; title: string; reflection: string };
 // 365 reflexões originais distribuídas no ano; referências bíblicas identificadas, sem transcrever traduções.
-export const annualMessages: DailyMessage[] = 
+export const annualMessages: DailyMessage[] = [
   {"reference":"Provérbios 16:3","title":"Planos e dedicação","reflection":"Entregue seus planos a Deus e faça bem a sua parte. Bons resultados começam com escolhas responsáveis."},
   {"reference":"Salmos 133:1","title":"União","reflection":"União não significa pensar igual. É respeitar as diferenças e permanecer junto quando alguém precisa."},
   {"reference":"Filipenses 4:13","title":"Perseverança","reflection":"Nem todo avanço é rápido. Continue com fé e coragem, mesmo quando o caminho parecer difícil."},
