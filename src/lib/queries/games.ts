@@ -337,6 +337,12 @@ export async function getGameRosterPlayers(
   }));
 }
 
+export async function getPublicBaviRoundScores(token: string): Promise<{round_number:number;bahia_goals:number;vitoria_goals:number}[]> {
+  const supabase=await createClient();
+  const {data}=await supabase.rpc("get_public_bavi_round_scores",{_token:token});
+  return data??[];
+}
+
 export async function getPublicGameSpecialMode(token: string): Promise<"normal" | "bavi"> {
   const supabase = await createClient();
   const { data } = await supabase.rpc("get_public_game_special_mode", { _token: token });
