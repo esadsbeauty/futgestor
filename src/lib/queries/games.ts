@@ -337,6 +337,11 @@ export async function getGameRosterPlayers(
   }));
 }
 
+export async function getPublicGameSpecialMode(token: string): Promise<"normal" | "bavi"> {
+  const supabase = await createClient();
+  const { data } = await supabase.rpc("get_public_game_special_mode", { _token: token });
+  return data === "bavi" ? "bavi" : "normal";
+}
 export async function getPublicGameInvite(token: string) {
   const supabase = await createClient();
   const { data, error } = await supabase.rpc("get_public_game_invite", {
