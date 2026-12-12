@@ -67,14 +67,15 @@ export async function getMyPlayerAccount(): Promise<PlayerAccountData> {
   const visibleGames = (gamesData ?? []) as PlayerAccountGame[];
   const scheduledIds = visibleGames.filter((game) => !game.attendance_locked).map((game) => game.game_id);
   const { data: invites, error: invitesError } = scheduledIds.length
-    ? await createAdminClient().from("games").select("id, public_invite_token").eq("organization_id", portal.organization_id).eq("status", "scheduled").in("id", scheduledIds)
+    ? await createAdminClient().from("games").select("id, public_invite_token, special_mode").eq("organization_id", portal.organization_id).eq("status", "scheduled").in("id", scheduledIds)
     : { data: [], error: null };
   if (invitesError) throw new Error("Não foi possível carregar os links dos jogos.");
   const inviteTokens = new Map((invites ?? []).map((game) => [game.id, game.public_invite_token]));
+  const specialModes = new Map((invites ?? []).map((game) => [game.id, game.special_mode]));
 
   return {
     portal,
-    games: visibleGames.map((game) => ({ ...game, public_invite_token: inviteTokens.get(game.game_id) ?? null })),
+    games: visibleGames.map((game) => ({ ...game, public_invite_token: inviteTokens.get(game.game_id) ?? null, special_mode: specialModes.get(game.game_id) === "bavi" ? "bavi" : "normal" })),
     finance: (financeData?.[0] as PlayerAccountFinance | undefined) ?? null,
     pendingPlayers: (pendingData ?? []) as PlayerPendingAmount[],
     recentEvents: (eventsData ?? []) as PlayerRecentGameEvent[],
