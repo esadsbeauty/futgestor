@@ -32,10 +32,12 @@ const positionLabels = Object.fromEntries(
 export function OwnGameAttendanceCard({
   gameId,
   gameFormat,
+  specialMode = "normal",
   player,
 }: {
   gameId: string;
   gameFormat: GameFormat;
+  specialMode?: "normal" | "bavi";
   player: GameAttendancePlayer;
 }) {
   const [choosing, setChoosing] = useState(false);
@@ -115,6 +117,17 @@ export function OwnGameAttendanceCard({
             </select>
           </label>
 
+          {specialMode === "bavi" ? (
+            <fieldset className="mt-4 rounded-xl border border-[var(--border)] p-3">
+              <legend className="px-1 text-sm font-bold">Qual time você representa?</legend>
+              {([["bahia","🔵🔴⚪ Bahia"],["vitoria","🔴⚫ Vitória"],["indiferente","⚽ Sem preferência"]] as const).map(([value,label])=>(
+                <label key={value} className="mt-2 flex items-center gap-2 text-sm">
+                  <input type="radio" name="fan_team" value={value} required defaultChecked={player.team_number === (value === "bahia" ? 1 : value === "vitoria" ? 2 : -1)} />
+                  {label}
+                </label>
+              ))}
+            </fieldset>
+          ) : null}
           <p className="mt-2 text-xs leading-5 text-[var(--muted)]">
             A posição escolhida ficará salva no seu perfil e será sugerida nos próximos jogos.
           </p>
