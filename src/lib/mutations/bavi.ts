@@ -3,6 +3,7 @@
 import { revalidatePath } from "next/cache";
 import { getCurrentOrganizationForUser } from "@/lib/queries/participants";
 import { createClient } from "@/lib/supabase/server";
+import { createAdminClient } from "@/lib/supabase/admin";
 
 export async function updateBaviTeamAssignment(formData: FormData): Promise<void> {
   const gameId = String(formData.get("game_id") ?? "");
@@ -37,6 +38,29 @@ export async function updateBaviTeamAssignment(formData: FormData): Promise<void
     if (error) throw new Error("Não foi possível atualizar o time.");
   }
 
+  revalidatePath(`/jogos/${gameId}`);
+  revalidatePath("/meu-grupo");
+}
+
+export async function saveBaviRoundScore(formData: FormData): Promise<void> {
+  const gameId=String(formData.get("game_id")??"");
+  const round=Number(formData.get("round_number"));
+  const bahia=Number(formData.get("bahia_goals"));
+  const vitoria=Number(formData.get("vitoria_goals"));
+  const limit=round===3?5:10;
+  if(!/^[0-9a-f-]{36}$/i.test(gameId) || ![1,2,3].includes(round) ||
+    !Number.isInteger(bahia) || !Number.isInteger(vitoria) ||
+    bahia<0 || vitoria<0 || bahia>limit || vitoria>limit) return;
+  const organization=await getCurrentOrganizationForUser();
+  const supabase=await createClient();
+  const {data:game}=await supabase.from("games").select("id,status,special_mode")
+    .eq("id",gameId).eq("organization_id",organization.id).maybeSingle();
+  if(!game || game.status!=="scheduled" || game.special_mode!=="bavi") return;
+  const admin=createAdminClient();
+  const {error}=await admin.from("game_round_scores")
+    .upsert({organization_id:organization.id,game_id:gameId,round_number:round,bahia_goals:bahia,vitoria_goals:vitoria,updated_at:new Date().toISOString()},
+      {onConflict:"game_id,round_number"});
+  if(error) throw new Error("Não foi possível registrar o placar.");
   revalidatePath(`/jogos/${gameId}`);
   revalidatePath("/meu-grupo");
 }
