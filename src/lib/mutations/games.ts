@@ -271,13 +271,18 @@ export async function confirmPublicGamePresence(
   }
 
   const supabase = await createClient();
-  const { error } = await supabase.rpc("confirm_public_game_presence", {
-    _token: token,
-    _name: parsed.data.name,
-    _attendance_status: parsed.data.attendance_status,
-    _sport_type: parsed.data.sport_type,
-    _position: parsed.data.position,
-  });
+  const selectedTeam = String(formData.get("fan_team") ?? "");
+  const { error } = await supabase.rpc(
+    selectedTeam ? "confirm_public_bavi_presence" : "confirm_public_game_presence",
+    {
+      _token: token,
+      _name: parsed.data.name,
+      _attendance_status: parsed.data.attendance_status,
+      _sport_type: parsed.data.sport_type,
+      _position: parsed.data.position,
+      ...(selectedTeam ? { _fan_team: selectedTeam } : {}),
+    }
+  );
 
   if (error) {
     return fail("Não foi possível confirmar sua presença. Verifique se o convite ainda está ativo.");
