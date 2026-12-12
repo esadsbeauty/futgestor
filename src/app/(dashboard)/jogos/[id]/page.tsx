@@ -15,6 +15,7 @@ import {
   RemoveGameEventButton,
 } from "@/components/futgestor/game-detail-actions";
 import { GameSummary } from "@/components/futgestor/game-summary";
+import { BaviAdminPanel } from "@/components/futgestor/bavi-admin-panel";
 import { PublicGameInviteCard } from "@/components/futgestor/public-game-invite-card";
 import { OwnGameAttendanceCard } from "@/components/futgestor/own-game-attendance-card";
 import {
@@ -153,6 +154,8 @@ export default async function GamePage({
         billingMode={o.billing_mode}
         eligiblePlayers={eligible}
       />
+
+      {game.special_mode === "bavi" ? <BaviAdminPanel gameId={game.id} roster={rosterPlayers} /> : null}
 
       <section className="mt-10">
         <div>
