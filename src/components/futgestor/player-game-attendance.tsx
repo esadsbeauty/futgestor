@@ -40,6 +40,7 @@ export function PlayerGameAttendance({
 }) {
   const [state, action, pending] = useActionState(respondMyGameAttendance, initialState);
   const [positionOpen, setPositionOpen] = useState(false);
+  const [fanTeam, setFanTeam] = useState("");
   const status = state.ok && state.status ? state.status : game.attendance_status;
   const positions = game.game_format === "field" ? footballPositions : futsalPositions;
   const myRosterEntry = roster.find((entry) => entry.is_current_user);
@@ -101,7 +102,7 @@ export function PlayerGameAttendance({
           <p className="text-[10px] font-bold uppercase tracking-[.16em] text-[var(--brand)]">Seu time</p>
           <div className="mt-2 flex items-center justify-between gap-3">
             <div>
-              <p className="text-2xl font-black">Time {myRosterEntry.team_number}</p>
+              <p className="text-2xl font-black">{game.special_mode === "bavi" ? (myRosterEntry.team_number === 1 ? "Bahia" : "Vitória") : `Time ${myRosterEntry.team_number}`}</p>
               <p className="mt-1 text-sm text-[var(--muted)]">
                 {myRosterEntry.position ? positionLabels[myRosterEntry.position] : "Posição não definida"}
               </p>
@@ -128,7 +129,7 @@ export function PlayerGameAttendance({
               return (
                 <div key={team} className="rounded-xl border border-[var(--border)] bg-white/[.025] p-3">
                   <div className="flex items-center justify-between gap-2">
-                    <p className="text-sm font-black">Time {team}</p>
+                    <p className="text-sm font-black">{game.special_mode === "bavi" ? (team === 1 ? "🔵🔴⚪ Bahia" : "🔴⚫ Vitória") : `Time ${team}`}</p>
                     <span className="text-[11px] text-[var(--muted)]">{players.length} jogador(es)</span>
                   </div>
                   <div className="mt-3 space-y-2">
@@ -178,9 +179,21 @@ export function PlayerGameAttendance({
                 <option value="" disabled>Selecione sua posição</option>
                 {positions.map(([value, label]) => <option key={value} value={value}>{label}</option>)}
               </select>
+              {game.special_mode === "bavi" ? (
+                <fieldset className="mt-5 rounded-xl border border-[var(--border)] p-3">
+                  <legend className="px-2 text-sm font-bold">Qual time você vai representar?</legend>
+                  <div className="mt-2 grid gap-2">
+                    {[["bahia","🔵🔴⚪ Bahia"],["vitoria","🔴⚫ Vitória"],["indiferente","⚽ Sem preferência"]].map(([value,label])=>(
+                      <label key={value} className="flex items-center gap-3 rounded-lg border border-[var(--border)] p-3 text-sm">
+                        <input type="radio" name="fan_team" value={value} required onChange={()=>setFanTeam(value)} />{label}
+                      </label>
+                    ))}
+                  </div>
+                </fieldset>
+              ) : null}
               <div className="mt-5 grid grid-cols-2 gap-3">
                 <button type="button" onClick={() => setPositionOpen(false)} className="focus-ring min-h-11 rounded-xl border border-[var(--border)] font-bold">Cancelar</button>
-                <button disabled={pending} className="focus-ring min-h-11 rounded-xl bg-[var(--success)] font-bold text-[#02150d] disabled:opacity-50">
+                <button disabled={pending || (game.special_mode === "bavi" && !fanTeam)} className="focus-ring min-h-11 rounded-xl bg-[var(--success)] font-bold text-[#02150d] disabled:opacity-50">
                   {pending ? "Confirmando..." : "Confirmar"}
                 </button>
               </div>
