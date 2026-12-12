@@ -20,6 +20,7 @@ export const gameSchema = z.object({
     .transform((value) => value || null),
   status: z.enum(["scheduled", "completed", "canceled"]),
   game_format: z.enum(["court", "field"]).default("court"),
+  special_mode: z.enum(["normal", "bavi"]).default("normal"),
 });
 
 export const gameExpenseSchema = z.object({
