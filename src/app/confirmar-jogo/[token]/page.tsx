@@ -7,6 +7,7 @@ import {
   getPublicGameInviteResponses,
   getPublicGameRoster,
   getPublicGameSpecialMode,
+  getPublicBaviRoundScores,
 } from "@/lib/queries/games";
 import type { GuestPosition } from "@/types/games";
 
@@ -31,11 +32,12 @@ export default async function PublicGameInvitePage({
   params: Promise<{ token: string }>;
 }) {
   const { token } = await params;
-  const [game, responses, roster, specialMode] = await Promise.all([
+  const [game, responses, roster, specialMode, roundScores] = await Promise.all([
     getPublicGameInvite(token),
     getPublicGameInviteResponses(token),
     getPublicGameRoster(token),
     getPublicGameSpecialMode(token),
+    getPublicBaviRoundScores(token),
   ]);
 
   if (!game) {
@@ -97,11 +99,11 @@ export default async function PublicGameInvitePage({
           <section className="lg:col-span-2">
             <div className="mb-3">
               <p className="text-[10px] font-bold uppercase tracking-[.2em] text-[var(--brand)]">
-                Sorteio realizado
+                {specialMode === "bavi" ? "ESCALAÇÃO DO BAVI" : "Sorteio realizado"}
               </p>
-              <h2 className="mt-2 text-xl font-black">Times sorteados</h2>
+              <h2 className="mt-2 text-xl font-black">{specialMode === "bavi" ? "Bahia × Vitória" : "Times sorteados"}</h2>
               <p className="mt-1 text-sm text-[var(--muted)]">
-                Confira abaixo em qual time cada jogador ficou.
+                {specialMode === "bavi" ? "Equipes definidas pela torcida, com ajustes da organização quando necessários." : "Confira abaixo em qual time cada jogador ficou."}
               </p>
             </div>
 
@@ -137,6 +139,22 @@ export default async function PublicGameInvitePage({
                 </div>
               ))}
             </div>
+          </section>
+        ) : null}
+
+        {specialMode === "bavi" && roundScores.length>0 ? (
+          <section className="card p-5 sm:p-6 lg:col-span-2">
+            <p className="text-[10px] font-bold uppercase tracking-[.2em] text-[var(--brand)]">PLACAR DO CLÁSSICO</p>
+            <h2 className="mt-2 text-xl font-black">Bahia × Vitória</h2>
+            <div className="mt-4 grid gap-2 sm:grid-cols-3">
+              {roundScores.map(round=>(
+                <div key={round.round_number} className="rounded-xl border border-[var(--border)] p-4 text-center">
+                  <p className="text-xs text-[var(--muted)]">{round.round_number}º jogo</p>
+                  <p className="mt-2 text-2xl font-black">{round.bahia_goals} × {round.vitoria_goals}</p>
+                </div>
+              ))}
+            </div>
+            <p className="mt-4 font-bold">Total: Bahia {roundScores.reduce((sum,row)=>sum+row.bahia_goals,0)} × {roundScores.reduce((sum,row)=>sum+row.vitoria_goals,0)} Vitória</p>
           </section>
         ) : null}
 
