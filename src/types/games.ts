@@ -30,6 +30,7 @@ export type Game = {
   notes: string | null;
   status: GameStatus;
   game_format: GameFormat;
+  special_mode?: "normal" | "bavi";
   public_invite_token: string;
   public_invite_active: boolean;
   created_by: string;
