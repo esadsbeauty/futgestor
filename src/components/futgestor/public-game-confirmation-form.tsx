@@ -32,12 +32,15 @@ const footballPositions = [
 export function PublicGameConfirmationForm({
   token,
   gameFormat,
+  specialMode = "normal",
 }: {
   token: string;
   gameFormat: GameFormat;
+  specialMode?: "normal" | "bavi";
 }) {
   const [state, action, pending] = useActionState(confirmPublicGamePresence, initialState);
   const [attendanceStatus, setAttendanceStatus] = useState<GuestAttendanceStatus | "">("");
+  const [fanTeam, setFanTeam] = useState("");
   const positions = gameFormat === "field" ? footballPositions : futsalPositions;
 
   if (state.ok) {
@@ -94,6 +97,24 @@ export function PublicGameConfirmationForm({
         </div>
       </div>
 
+      {specialMode === "bavi" && attendanceStatus === "confirmed" ? (
+        <fieldset className="rounded-2xl border border-[var(--border)] p-4">
+          <legend className="px-2 text-sm font-bold">Qual time você vai representar?</legend>
+          <div className="mt-2 grid gap-2">
+            {[
+              ["bahia", "🔵🔴⚪ Bahia"],
+              ["vitoria", "🔴⚫ Vitória"],
+              ["indiferente", "⚽ Sem preferência"],
+            ].map(([value,label]) => (
+              <label key={value} className={`flex cursor-pointer items-center gap-3 rounded-xl border p-3 text-sm font-bold ${fanTeam===value?"border-[var(--brand)] bg-[var(--brand)]/10":"border-[var(--border)]"}`}>
+                <input type="radio" name="fan_team" value={value} required onChange={()=>setFanTeam(value)} />{label}
+              </label>
+            ))}
+          </div>
+          <p className="mt-2 text-xs text-[var(--muted)]">A organização poderá ajustar os times para equilibrar a partida.</p>
+        </fieldset>
+      ) : null}
+
       {attendanceStatus === "confirmed" ? (
         <label className="block">
           <span className="text-sm font-medium">Sua posição</span>
@@ -110,7 +131,7 @@ export function PublicGameConfirmationForm({
       {state.message ? <p role="alert" className="text-sm text-[var(--danger)]">{state.message}</p> : null}
 
       <button
-        disabled={pending || !attendanceStatus}
+        disabled={pending || !attendanceStatus || (specialMode === "bavi" && attendanceStatus === "confirmed" && !fanTeam)}
         className="focus-ring min-h-12 w-full rounded-xl bg-[var(--brand)] px-5 font-bold text-[#01111d] disabled:opacity-60"
       >
         {pending ? "Salvando resposta..." : "Confirmar resposta"}
