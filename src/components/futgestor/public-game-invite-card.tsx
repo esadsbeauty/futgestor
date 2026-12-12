@@ -243,11 +243,18 @@ function RosterPaymentButton({ player, gameId }: { player: GameRosterPlayer; gam
 
 function MoveTeamButton({ player, gameId }: { player: GameRosterPlayer; gameId: string }) {
   const [state, action, pending] = useActionState(updateGamePlayerTeam, initialState);
-  if (!player.team_number) return null;
   const target = player.team_number === 1 ? 2 : 1;
 
   return (
-    <div>
+    <div className="flex gap-2">
+      {!player.team_number ? (
+        <form action={action}>
+          <input type="hidden" name="roster_id" value={player.id} />
+          <input type="hidden" name="game_id" value={gameId} />
+          <input type="hidden" name="team_number" value="1" />
+          <button disabled={pending} className="min-h-10 rounded-xl border border-blue-500/40 px-3 text-xs font-bold text-blue-400">Time 1</button>
+        </form>
+      ) : null}
       <form action={action}>
         <input type="hidden" name="roster_id" value={player.id} />
         <input type="hidden" name="game_id" value={gameId} />
@@ -256,7 +263,7 @@ function MoveTeamButton({ player, gameId }: { player: GameRosterPlayer; gameId: 
           disabled={pending}
           className="min-h-10 rounded-xl border border-[var(--border)] px-3 text-xs font-bold text-[var(--brand)] disabled:opacity-50"
         >
-          {pending ? "Movendo..." : `Mover p/ Time ${target}`}
+          {pending ? "Movendo..." : player.team_number ? `Mover p/ Time ${target}` : "Colocar no Time 2"}
         </button>
       </form>
       {state.message && !state.ok ? <p className="mt-1 text-[11px] text-[var(--danger)]">{state.message}</p> : null}
@@ -649,7 +656,7 @@ export function PublicGameInviteCard({
           Jogadores do jogo
         </h2>
         <p className="mt-1 text-sm text-[var(--muted)]">
-          Uma única lista para presença, pagamento e sorteio. Participantes e convidados entram no mesmo fluxo.
+          {game.special_mode === "bavi" ? "Edição especial: Bahia x Vitória. Equipes separadas pela torcida escolhida." : "Uma única lista para presença, pagamento e sorteio. Participantes e convidados entram no mesmo fluxo."}
         </p>
       </div>
 
@@ -699,7 +706,7 @@ export function PublicGameInviteCard({
             <span className="text-[var(--muted)]">no sorteio</span>
           </div>
 
-          <DrawTeamsForm gameId={game.id} count={confirmed.length} hasDraw={hasDraw} />
+          {game.special_mode === "bavi" ? <span className="text-xs font-bold text-[var(--brand)]">🔵🔴⚪ Bahia {teamOne.length} × {teamTwo.length} Vitória 🔴⚫ · {waiting.length} sem equipe</span> : <DrawTeamsForm gameId={game.id} count={confirmed.length} hasDraw={hasDraw} />}
         </div>
       </div>
 
@@ -711,7 +718,7 @@ export function PublicGameInviteCard({
         <div className="mt-4 grid gap-4 md:grid-cols-2">
           <div className="card p-4">
             <div className="flex items-center justify-between">
-              <h3 className="font-black">Time 1</h3>
+              <h3 className="font-black">{game.special_mode === "bavi" ? "🔵🔴⚪ Bahia" : "Time 1"}</h3>
               <span className="text-xs text-[var(--muted)]">
                 {teamOne.length} jogador(es)
               </span>
@@ -725,7 +732,7 @@ export function PublicGameInviteCard({
 
           <div className="card p-4">
             <div className="flex items-center justify-between">
-              <h3 className="font-black">Time 2</h3>
+              <h3 className="font-black">{game.special_mode === "bavi" ? "🔴⚫ Vitória" : "Time 2"}</h3>
               <span className="text-xs text-[var(--muted)]">
                 {teamTwo.length} jogador(es)
               </span>
