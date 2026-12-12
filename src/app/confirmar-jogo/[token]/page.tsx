@@ -6,6 +6,7 @@ import {
   getPublicGameInvite,
   getPublicGameInviteResponses,
   getPublicGameRoster,
+  getPublicGameSpecialMode,
 } from "@/lib/queries/games";
 import type { GuestPosition } from "@/types/games";
 
@@ -30,10 +31,11 @@ export default async function PublicGameInvitePage({
   params: Promise<{ token: string }>;
 }) {
   const { token } = await params;
-  const [game, responses, roster] = await Promise.all([
+  const [game, responses, roster, specialMode] = await Promise.all([
     getPublicGameInvite(token),
     getPublicGameInviteResponses(token),
     getPublicGameRoster(token),
+    getPublicGameSpecialMode(token),
   ]);
 
   if (!game) {
@@ -63,7 +65,7 @@ export default async function PublicGameInvitePage({
         <section className="card glow-card p-7 sm:p-9">
           <div className="text-center">
             <p className="text-[10px] font-bold uppercase tracking-[.22em] text-[var(--brand)]">
-              Convite para o jogo
+              {specialMode === 'bavi' ? 'EDIÇÃO ESPECIAL · BAVI' : 'Convite para o jogo'}
             </p>
             <h1 className="mt-3 text-3xl font-black tracking-tight">{game.title}</h1>
             <p className="mt-2 text-sm text-[var(--muted)]">{game.organization_name}</p>
@@ -87,7 +89,7 @@ export default async function PublicGameInvitePage({
           </div>
 
           <div className="mt-7">
-            <PublicGameConfirmationForm token={token} gameFormat={game.game_format} />
+            <PublicGameConfirmationForm token={token} gameFormat={game.game_format} specialMode={specialMode} />
           </div>
         </section>
 
@@ -107,7 +109,7 @@ export default async function PublicGameInvitePage({
               {[{ number: 1, players: teamOne }, { number: 2, players: teamTwo }].map((team) => (
                 <div key={team.number} className="card p-4">
                   <div className="flex items-center justify-between gap-3">
-                    <h3 className="font-black">Time {team.number}</h3>
+                    <h3 className="font-black">{specialMode === "bavi" ? (team.number === 1 ? "🔵🔴⚪ Bahia" : "🔴⚫ Vitória") : `Time ${team.number}`}</h3>
                     <span className="text-xs text-[var(--muted)]">
                       {team.players.length} jogador(es)
                     </span>
