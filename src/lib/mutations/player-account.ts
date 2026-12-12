@@ -58,11 +58,16 @@ export async function respondMyGameAttendance(
 
   const supabase = await createClient();
 
-  const { data, error } = await supabase.rpc("respond_my_game_attendance", {
-    _game_id: parsed.data.game_id,
-    _status: parsed.data.status,
-    _position: parsed.data.status === "confirmed" ? parsed.data.position : null,
-  });
+  const fanTeam = String(formData.get("fan_team") ?? "");
+  const { data, error } = await supabase.rpc(
+    fanTeam ? "respond_my_bavi_attendance" : "respond_my_game_attendance",
+    {
+      _game_id: parsed.data.game_id,
+      _status: parsed.data.status,
+      _position: parsed.data.status === "confirmed" ? parsed.data.position : null,
+      ...(fanTeam ? { _fan_team: fanTeam } : {}),
+    }
+  );
 
   if (error || !data) {
     return { ok: false, message: "Não foi possível atualizar sua presença." };
