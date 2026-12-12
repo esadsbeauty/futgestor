@@ -228,6 +228,7 @@ export default async function GamePage({
               key={player.player_id}
               gameId={id}
               gameFormat={game.game_format}
+              specialMode={game.special_mode}
               player={player}
             />
           ))}
