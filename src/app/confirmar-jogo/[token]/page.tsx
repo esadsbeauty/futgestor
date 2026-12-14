@@ -14,6 +14,10 @@ import type { GuestPosition } from "@/types/games";
 
 export const dynamic = "force-dynamic";
 
+function routeBaviParticipantsOnly(mode: "normal" | "bavi") {
+  if (mode === "bavi") redirect("/login?next=%2Fmeu-grupo");
+}
+
 const positionLabels: Record<GuestPosition, string> = {
   goalkeeper: "Goleiro",
   fixed: "Fixo",
@@ -41,7 +45,7 @@ export default async function PublicGameInvitePage({
     getPublicBaviRoundScores(token),
   ]);
 
-  if (specialMode === "bavi") redirect("/login?next=%2Fmeu-grupo");
+  routeBaviParticipantsOnly(specialMode);
 
   if (!game) {
     return (
