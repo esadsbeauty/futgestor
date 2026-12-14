@@ -40,7 +40,9 @@ export async function signup(
   _: AuthState,
   formData: FormData
 ): Promise<AuthState> {
-  const parsed = signupSchema.safeParse(Object.fromEntries(formData));
+  return { error: "Novos cadastros estão temporariamente suspensos. Entre com seu perfil existente ou recupere sua senha." };
+
+  /* const parsed = signupSchema.safeParse(Object.fromEntries(formData));
 
   if (!parsed.success) {
     return {
@@ -65,7 +67,7 @@ export async function signup(
 
   return {
     error: "Conta criada. Confira seu e-mail para confirmar o acesso.",
-  };
+  }; */
 }
 
 export async function recover(
