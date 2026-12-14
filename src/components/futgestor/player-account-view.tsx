@@ -83,7 +83,7 @@ function GameCard({
       </div>
 
       <PlayerGameAttendance game={game} roster={roster} />
-      {!game.attendance_locked && <ShareGameInvite inviteToken={game.public_invite_token} gameTitle={game.title} />}
+      {!game.attendance_locked && game.special_mode !== "bavi" && <ShareGameInvite inviteToken={game.public_invite_token} gameTitle={game.title} />}
     </article>
   );
 }
