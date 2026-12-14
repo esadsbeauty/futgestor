@@ -1,4 +1,5 @@
 import { CalendarDays, CheckCircle2, Link2Off, MapPin, XCircle } from "lucide-react";
+import { redirect } from "next/navigation";
 import { WordOfTheDay } from "@/components/futgestor/word-of-the-day";
 import { PublicGameConfirmationForm } from "@/components/futgestor/public-game-confirmation-form";
 import { formatDate } from "@/lib/formatters";
@@ -39,6 +40,8 @@ export default async function PublicGameInvitePage({
     getPublicGameSpecialMode(token),
     getPublicBaviRoundScores(token),
   ]);
+
+  if (specialMode === "bavi") redirect("/login?next=%2Fmeu-grupo");
 
   if (!game) {
     return (
