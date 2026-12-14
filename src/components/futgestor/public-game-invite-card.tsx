@@ -611,7 +611,7 @@ export function PublicGameInviteCard({
   eligiblePlayers: Participant[];
 }) {
   const [copied, setCopied] = useState(false);
-  const inviteUrl = `${
+  const inviteUrl = game.special_mode === "bavi" ? `${appUrl}/login?next=%2Fmeu-grupo` : `${
     appUrl ||
     (typeof window !== "undefined" ? window.location.origin : "")
   }/confirmar-jogo/${game.public_invite_token}`;
@@ -664,7 +664,7 @@ export function PublicGameInviteCard({
         <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
           <div className="min-w-0">
             <p className="text-xs font-bold uppercase tracking-[.14em] text-[var(--brand)]">
-              Link do jogo
+              {game.special_mode === "bavi" ? "Acesso exclusivo de participantes" : "Link do jogo"}
             </p>
             <p className="mt-2 break-all text-sm text-[var(--muted)]">
               {inviteUrl}
