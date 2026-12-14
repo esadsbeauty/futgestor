@@ -2,7 +2,7 @@
 
 import { redirect } from "next/navigation";
 import { createClient } from "@/lib/supabase/server";
-import { loginSchema, signupSchema } from "@/lib/validators/auth";
+import { loginSchema } from "@/lib/validators/auth";
 
 export type AuthState = { error?: string };
 
@@ -38,36 +38,11 @@ export async function login(
 
 export async function signup(
   _: AuthState,
-  formData: FormData
+  _formData: FormData
 ): Promise<AuthState> {
-  return { error: "Novos cadastros estão temporariamente suspensos. Entre com seu perfil existente ou recupere sua senha." };
-
-  /* const parsed = signupSchema.safeParse(Object.fromEntries(formData));
-
-  if (!parsed.success) {
-    return {
-      error: "Revise os campos. O vencimento deve estar entre 1 e 31.",
-    };
-  }
-
-  const supabase = await createClient();
-  const origin = String(formData.get("origin"));
-  const { email, password, ...data } = parsed.data;
-
-  const { error } = await supabase.auth.signUp({
-    email,
-    password,
-    options: {
-      emailRedirectTo: `${origin}/auth/callback`,
-      data,
-    },
-  });
-
-  if (error) return { error: error.message };
-
   return {
-    error: "Conta criada. Confira seu e-mail para confirmar o acesso.",
-  }; */
+    error: "Novos cadastros estão temporariamente suspensos. Acesse seu perfil existente ou recupere sua senha.",
+  };
 }
 
 export async function recover(
