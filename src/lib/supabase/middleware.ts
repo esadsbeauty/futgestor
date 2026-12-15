@@ -45,6 +45,11 @@ export async function updateSession(request: NextRequest) {
   }
 
   const isPlayer = user?.user_metadata?.account_type === "player";
+  const canOpenPlayerArea = async () => {
+    if (!user) return false;
+    const { data, error } = await supabase.rpc("get_my_player_portal");
+    return !error && Boolean(data?.[0]?.available);
+  };
   const mustChangePassword = Boolean(
     user?.user_metadata?.must_change_password
   );
@@ -54,8 +59,9 @@ export async function updateSession(request: NextRequest) {
   }
 
   if (user && isAuth) {
+    const hasPlayerProfile = isPlayer || await canOpenPlayerArea();
     return NextResponse.redirect(
-      new URL(isPlayer ? "/meu-grupo" : "/dashboard", request.url)
+      new URL(hasPlayerProfile ? "/meu-grupo" : "/dashboard", request.url)
     );
   }
 
@@ -63,7 +69,7 @@ export async function updateSession(request: NextRequest) {
     return NextResponse.redirect(new URL("/meu-grupo", request.url));
   }
 
-  if (user && !isPlayer && pathname === "/meu-grupo") {
+  if (user && !isPlayer && pathname === "/meu-grupo" && !(await canOpenPlayerArea())) {
     return NextResponse.redirect(new URL("/dashboard", request.url));
   }
 
