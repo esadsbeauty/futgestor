@@ -29,7 +29,8 @@ export async function login(
     redirect("/nova-senha");
   }
 
-  if (data.user.user_metadata?.account_type === "player") {
+  const { data: playerPortal, error: portalError } = await supabase.rpc("get_my_player_portal");
+  if (data.user.user_metadata?.account_type === "player" || (!portalError && playerPortal?.[0]?.available)) {
     redirect("/meu-grupo");
   }
 
@@ -102,5 +103,6 @@ export async function updateRecoveredPassword(
     return { error: "Não foi possível alterar a senha. Tente novamente." };
   }
 
-  redirect(user.user_metadata?.account_type === "player" ? "/meu-grupo" : "/dashboard");
+  const { data: playerPortal, error: portalError } = await supabase.rpc("get_my_player_portal");
+  redirect(user.user_metadata?.account_type === "player" || (!portalError && playerPortal?.[0]?.available) ? "/meu-grupo" : "/dashboard");
 }
